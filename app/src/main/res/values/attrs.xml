@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="labelMin" format="string" />
+    <attr name="labelMax" format="string" />
+    <attr name="valueMin" format="integer" />
+    <attr name="valueMax" format="integer" />
+    <attr name="showValue" format="boolean" />
+    <attr name="valueSubLabel" format="string" />
+    <attr name="icon" format="reference" />
+
+    <declare-styleable name="IconPreferenceScreen">
+        <attr name="icon" />
+    </declare-styleable>
+
+    <declare-styleable name="SeekBarPreference">
+        <attr name="labelMin" />
+        <attr name="labelMax" />
+        <attr name="valueMin" />
+        <attr name="valueMax" />
+        <attr name="showValue" />
+        <attr name="valueSubLabel" />
+    </declare-styleable>
+
+    <item type="id" name="nav_bar_buttons" />
+</resources>

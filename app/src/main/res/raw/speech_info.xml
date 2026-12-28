@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<speech_info app_name="ANDROID_SWYPE_NMSPSDK_20111213" default_gateway_ip_addr="bi.nvc.enUS.nuancemobility.net" default_port_id="443" >
+    <!-- <language lang_id="0x0109" lang_name="en_US" lang_server="FlexT9.nuancemobility.net" /> -->
+    <language  lang_name="en_US" lang_server="bi.nvc.enUS.nuancemobility.net" />
+    <language  lang_name="en_GB" lang_server="bi.nvc.enGB.nuancemobility.net" />
+    <language  lang_name="en_AU" lang_server="bi.nvc.enAU.nuancemobility.net" />
+    <language  lang_name="fr_CA" lang_server="bi.nvc.frCA.nuancemobility.net" />
+    <language  lang_name="fr_FR" lang_server="bi.nvc.frfr.nuancemobility.net" />
+    <language  lang_name="de_DE" lang_server="bi.nvc.dede.nuancemobility.net" />
+    <language  lang_name="it_IT" lang_server="bi.nvc.itit.nuancemobility.net" />
+    <language  lang_name="es_ES" lang_server="bi.nvc.eses.nuancemobility.net" />
+    <language  lang_name="es_US" lang_server="bi.nvc.esUS.nuancemobility.net" /> 
+</speech_info>
+

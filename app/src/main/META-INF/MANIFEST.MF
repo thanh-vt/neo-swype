@@ -1,0 +1,1776 @@
+Manifest-Version: 1.0
+Created-By: 1.0 (Android SignApk)
+
+Name: res/drawable-ldpi/hwcl_dark_lock_icon.png
+SHA1-Digest: ox9M57H1qNnyTZVYVT02UwqMAv0=
+
+Name: res/layout/progressbarpreference.xml
+SHA1-Digest: QylACFxLZrThwNsCSOY0NAEFBBg=
+
+Name: res/drawable-hdpi/hwcl_greenhighlight_tapped.xml
+SHA1-Digest: cfC2fmBdi+VEpTWnXEIzUrxOxz8=
+
+Name: assets/files/EnglishUS_TeachWord.png
+SHA1-Digest: Yu+Hlg5FAkkCyBWv34OPdToklj0=
+
+Name: res/drawable-large-mdpi/udb_ic_btn_delete.png
+SHA1-Digest: 10u0Y6yz2VrI4riOzxLxZ4M5v30=
+
+Name: assets/keyboards/display7_shifted.png
+SHA1-Digest: KLMzbXzbXKUSAkciXIc2q2yo01Q=
+
+Name: res/drawable/udb_btn_cancel.xml
+SHA1-Digest: 1/crJkvPiG7ueSedZ1lfZ1uN+kQ=
+
+Name: assets/keyboards/display1_SwypeLogoIcon-LS.png
+SHA1-Digest: oaqIBzjhXccqBpt2yTttUjmnOlU=
+
+Name: assets/keyboards/display5_symbols_etching_2.png
+SHA1-Digest: BwTZLRCO4nQJnOYy6z54YQdzCmA=
+
+Name: assets/keyboards/wcw_left_ls_QVGA.png
+SHA1-Digest: iv7WtZskrS4oH7ojoyP36++Bc0Q=
+
+Name: assets/keyboards/display7_unshifted.png
+SHA1-Digest: 3sGXh6H3TltM/9xH8Pdr1qEHTho=
+
+Name: assets/files/Qwerty-PT-Latin1.zkb.le
+SHA1-Digest: tq/ao5HfTfluMFCPJZQTC0oYUpU=
+
+Name: assets/keyboards/display4_emoticonsecondary.png
+SHA1-Digest: zzEdNkpiTs2GrsGHyh7uSx56BQ4=
+
+Name: assets/keyboards/display3_arrowup.png
+SHA1-Digest: O0vp7ik4Ls3O6q/dnBA9EHZZazg=
+
+Name: res/drawable-mdpi/hwcl_light_add.png
+SHA1-Digest: FfpP/G7nRSgSxh2s8Lt3QghNg5w=
+
+Name: res/drawable-large-mdpi/udb_ic_btn_add.png
+SHA1-Digest: SItXS5zS6gIBvOjD8lqg3+fqO7U=
+
+Name: assets/files/Edit-LS-Vietnamese.zkb.le
+SHA1-Digest: IcZVZzo03QoAeL1KeOlsmyX3Uhg=
+
+Name: res/drawable-hdpi/hwcl_dark_lock_icon.png
+SHA1-Digest: DjAF6ENhoJ17cPQD9MjD2/PIt88=
+
+Name: assets/files/Numbers-PT-Latin1.zkb.le
+SHA1-Digest: AlwdXzKakveQFuwAP+2gTS9eJKc=
+
+Name: assets/keyboards/display7_icon_Dragon.png
+SHA1-Digest: pHhd1HI26Zn1vQ0B55+COUEDNtg=
+
+Name: res/layout/accept_dialog_layout.xml
+SHA1-Digest: lwHuJh+aAUvKd4E6aObs4pfKRTw=
+
+Name: res/raw/terms_use.htm
+SHA1-Digest: 3i9Z5R4pi5eB4iLq1kwHa8q7vyY=
+
+Name: assets/keyboards/wcw_right_ls_VGA.png
+SHA1-Digest: 39S8yq1CITZNuFI+oK5r4M1L2Zg=
+
+Name: res/xml/method.xml
+SHA1-Digest: pD9opMHonvFg/P8dnB6P9Wl7DgE=
+
+Name: res/drawable-mdpi/udb_ic_btn_add.png
+SHA1-Digest: SItXS5zS6gIBvOjD8lqg3+fqO7U=
+
+Name: assets/keyboards/wcw_popup_left_QVGA.png
+SHA1-Digest: SfAEDJJfy4mOYP+UUWjxTzQD5Rg=
+
+Name: assets/keyboards/wcw_middle_pt_QVGA.png
+SHA1-Digest: 3273H8KQ3jTmXBxwyPgUnn8ipU8=
+
+Name: res/xml/wordsuggestionpreference.xml
+SHA1-Digest: jgcLhRXNiTEL62TZAFYA/CwTRHo=
+
+Name: assets/files/Spanish.htm
+SHA1-Digest: vpMl6L5Q9HABcN82/FpfpJLLP5k=
+
+Name: res/layout/lang_error_notification.xml
+SHA1-Digest: osgG4tqT+uYrUYCugVNrEWQ1VGI=
+
+Name: res/drawable-large-mdpi/udb_ic_btn_cancel.png
+SHA1-Digest: V21yj2m/KRJ4xiVEUlKv4wSkMZQ=
+
+Name: assets/keyboards/display1_backspace_sm.png
+SHA1-Digest: xiQAhenBAHSfuis7qQ2ciH4Z5eQ=
+
+Name: assets/keyboards/display8_delete.png
+SHA1-Digest: u0ogO1ooGweGP7sjjhrPuZDfHrQ=
+
+Name: assets/keyboards/display2_background_9patch.png
+SHA1-Digest: B1ME1OC/Ymtp+RH03lrz/7dCJ0I=
+
+Name: assets/files/Spanish.cpe.bin
+SHA1-Digest: jVc0j/7z8GV/1WOzI76Q7m4E5wk=
+
+Name: assets/keyboards/display5_SwypeLogoIcon_5Row.png
+SHA1-Digest: FYrUd34GJAurVGLHUaeogCUGClg=
+
+Name: assets/keyboards/display2_SwypeIconGlobe.png
+SHA1-Digest: ZNLs6KNiShR04dwWA8nF0HlB5jk=
+
+Name: res/layout/horizontalchoiceview.xml
+SHA1-Digest: OkAv8ue7Biede5NcGr78uhTx7yA=
+
+Name: assets/files/Vietnamese-PT-Vietnamese.zkb.le
+SHA1-Digest: uqPoIKoaom1v7pEaeAeSctqzSus=
+
+Name: assets/keyboards/display8_SwypeReturnKeyIcon.png
+SHA1-Digest: QraldufG39dVk0GIM96SUC4+QWY=
+
+Name: res/layout/udbmanager.xml
+SHA1-Digest: 5m5ngksRetbXU7FfR6pgiFRqqmI=
+
+Name: assets/keyboards/display3_numbutton_9patch.png
+SHA1-Digest: lGDgSQFo+l5PudhnubYEye4ffG0=
+
+Name: assets/keyboards/display6_glow.png
+SHA1-Digest: WpYZjvfxrmFcf9M5j2B/4j6kUmE=
+
+Name: assets/keyboards/display3_icon_Dragon.png
+SHA1-Digest: vuyzi16XOO/ldWX/pKBXUxWASe8=
+
+Name: assets/keyboards/display1_space_9patch.png
+SHA1-Digest: uWmb8MvwODq0oKPprev9lQcklqQ=
+
+Name: assets/keyboards/display2_shifted.png
+SHA1-Digest: 5wnc7ANofNOJWct2s+PDjfjFriU=
+
+Name: assets/keyboards/display2_backspaceword_edit.png
+SHA1-Digest: j7j4L3xViA++TlHxa5PVOWDHdZY=
+
+Name: assets/keyboards/display8_arrowleft.png
+SHA1-Digest: 9YwJ7lL6doVC9aUbEl4UPl6BNQI=
+
+Name: res/drawable-hdpi/udb_ic_btn_delete_disabled.png
+SHA1-Digest: azGVHJJLlM0wQrf5Rp37R0SpWMI=
+
+Name: assets/keyboards/display2_delete.png
+SHA1-Digest: FxLveKrjONbVXSXikKMtRInZMww=
+
+Name: assets/keyboards/display1_symbols_etching_1.png
+SHA1-Digest: 6wUyTXrucsM7P+HL5uTGRDhQwis=
+
+Name: assets/keyboards/display6_icon_Dragon-LS.png
+SHA1-Digest: RYP2g8mvvmyH37iFbw2mL206jUw=
+
+Name: res/xml-v9/method.xml
+SHA1-Digest: 5IBXzy4q/Me8rDjnaxpHWT8Zl8w=
+
+Name: assets/keyboards/display1_backspaceword_edit.png
+SHA1-Digest: 53sNpfbiXTNebJseRlLIFC4iUgs=
+
+Name: assets/keyboards/display7_capsbutton_9patch.png
+SHA1-Digest: Q3X7pBjulnVSJ31vk+C5Bo0CFBg=
+
+Name: assets/keyboards/display1_SwypeReturnKeyIcon.png
+SHA1-Digest: QraldufG39dVk0GIM96SUC4+QWY=
+
+Name: assets/files/Vietnamese-LS-Vietnamese.zkb.le
+SHA1-Digest: zrZzsv3H3Y/L9wRgAgEGE61/SHU=
+
+Name: res/layout/preference_icon.xml
+SHA1-Digest: UA48JAoMJIWNL+uQlptns4S8x4U=
+
+Name: assets/keyboards/display2_tab.png
+SHA1-Digest: Uik+B34iRPdPO54/6yNAemaPpXU=
+
+Name: assets/keyboards/display2_numbutton_9patch.png
+SHA1-Digest: SlgIs00baF5Y7WkGZDUl3KAzpoE=
+
+Name: assets/keyboards/display3_symbols_etching_1.png
+SHA1-Digest: IUjcTWMkDvHzc2/9jBSCIfEsuRY=
+
+Name: assets/keyboards/display7_numbutton_9patch.png
+SHA1-Digest: r5kmaDBNVBhjjuYwVjHUyKY9/PI=
+
+Name: assets/keyboards/display5_arrowright.png
+SHA1-Digest: pliKO12FBkbN3YWel/KGxxUjSJE=
+
+Name: assets/files/display5_SwypeScreen.ini
+SHA1-Digest: nkRqI2UZxeQvvWTKsWBDB79y5sA=
+
+Name: res/drawable-hdpi/udb_ic_btn_cancel.png
+SHA1-Digest: dBXE+6FLjt7ADK3zWOyOtLR+W80=
+
+Name: assets/keyboards/wcw_popup_middle_VGA.png
+SHA1-Digest: oBdxdFcjZFgsjNuGqvfH+WEK060=
+
+Name: assets/keyboards/display7_symbols_etching_2.png
+SHA1-Digest: IaFPUBTJuKAXXF2vr1SHugpQv+Y=
+
+Name: assets/keyboards/display8_backspaceword.png
+SHA1-Digest: 53sNpfbiXTNebJseRlLIFC4iUgs=
+
+Name: assets/keyboards/display4_icon_Dragon-LS.png
+SHA1-Digest: RYP2g8mvvmyH37iFbw2mL206jUw=
+
+Name: assets/keyboards/display6_delete.png
+SHA1-Digest: M79NBsqoEenJt5/ANm6Idxou3NQ=
+
+Name: res/drawable-hdpi/hwcl_dark_divider.xml
+SHA1-Digest: FD0g9UaDmxCjypr2o83bAOyubrI=
+
+Name: assets/keyboards/display8_icon_Dragon-LS.png
+SHA1-Digest: /BnsYahevysuWbqYsU6dsHuQYPw=
+
+Name: assets/files/display0_SwypeScreen.ini
+SHA1-Digest: rS0yfBCIPmf88fNxJJH24nFIWTs=
+
+Name: assets/keyboards/display0_arrowup.png
+SHA1-Digest: O0vp7ik4Ls3O6q/dnBA9EHZZazg=
+
+Name: assets/keyboards/wcw_right_pt_HD720.png
+SHA1-Digest: KvEmrnNWLxR4XxCQaZsv0QsOZbw=
+
+Name: assets/keyboards/wcw_popup_left_VGA.png
+SHA1-Digest: u2/+Wm2gnw8qcc6zT3Akp8egA2E=
+
+Name: assets/keyboards/wcw_more_QVGA.png
+SHA1-Digest: m1UQBw8St4XiGtzFVGK+KdCtERk=
+
+Name: res/layout-v11/udb_edit.xml
+SHA1-Digest: vjweSlA+GvcuGK4uA3QEvV1nUO4=
+
+Name: assets/keyboards/display5_SwypeReturnKeyIcon.png
+SHA1-Digest: yhuLv9FTPWRAbXQafLAS48ved0M=
+
+Name: res/drawable-hdpi/udb_ic_btn_done_disabled.png
+SHA1-Digest: AyL2oG6q6nwBaskfqKFy5ANo8AI=
+
+Name: res/drawable-large-mdpi/udb_ic_btn_done.png
+SHA1-Digest: SHLzLv4swrt/r4jmm8gv26XDLJ8=
+
+Name: res/drawable-mdpi/udb_ic_btn_remove_disabled.png
+SHA1-Digest: G3xdQUuPPT7QMh247w8sUgPttlM=
+
+Name: assets/keyboards/display1_funcbutton_9patch.png
+SHA1-Digest: P0+BBPkFaAGMupGUQhbAiv5TikI=
+
+Name: assets/keyboards/display3_backspace_sm.png
+SHA1-Digest: YzCCB9aCQrtmVtAppNPqeTxX1EI=
+
+Name: assets/keyboards/wcw_middle_pt_HD720.png
+SHA1-Digest: eFkV8vKiZGul852/DiN96a3FZgs=
+
+Name: assets/keyboards/display0_symbols_etching_2.png
+SHA1-Digest: ddbF7I7LRkkmElY95TmwWRto3rY=
+
+Name: assets/keyboards/display0_emoticonsecondary.png
+SHA1-Digest: SB6OUo8aN1JxpxDBJTxDFIfpg48=
+
+Name: assets/keyboards/display5_background_9patch.png
+SHA1-Digest: B1ME1OC/Ymtp+RH03lrz/7dCJ0I=
+
+Name: assets/keyboards/display0_space_9patch.png
+SHA1-Digest: 1g3324FrV9INti3RliMYjd/G9u0=
+
+Name: res/drawable-ldpi/udb_ic_btn_remove.png
+SHA1-Digest: 56VjNCEr0vNL5DL17OT8w6KthcU=
+
+Name: assets/keyboards/display7_SwypeNoSpaceOverlay.png
+SHA1-Digest: hhh7qq/+V6lhbpOe8u6RJBunj8Y=
+
+Name: assets/files/Vietnamese_TeachWord.png
+SHA1-Digest: n5e2h6vqek5PfcqlFtRvmEAQIWI=
+
+Name: assets/keyboards/display5_backspace_sm.png
+SHA1-Digest: MLoxnHJv7SZa/NstTOS1zj6DTr8=
+
+Name: res/drawable-hdpi/ic_settings_languages.png
+SHA1-Digest: jORgSF4L2y3bqpYLaBPdWLI2Fqo=
+
+Name: assets/files/display6_SwypeScreen.ini
+SHA1-Digest: kpzYLiL7opIsQgw6OVpzZOCXFvU=
+
+Name: assets/keyboards/display3_unshifted.png
+SHA1-Digest: xTSUdjovGuwlOdYBFy16znmYblM=
+
+Name: assets/keyboards/display7_emoticonprimary.png
+SHA1-Digest: vjL9A8yAHdXzm1DdSe+pkbUYg7I=
+
+Name: assets/keyboards/display5_arrowleft.png
+SHA1-Digest: 5JRGJTO7g4edGQQ9r/FL7UwMklU=
+
+Name: assets/keyboards/display0_textbutton_9patch.png
+SHA1-Digest: /hXaHrgny9NFjSL/VdQi9CExEYQ=
+
+Name: assets/keyboards/display3_SwypeLogoIcon-PT.png
+SHA1-Digest: e9f5BnB1Vx9VUjTqhPMsQfsSG2s=
+
+Name: assets/keyboards/display0_unshifted.png
+SHA1-Digest: xTSUdjovGuwlOdYBFy16znmYblM=
+
+Name: res/drawable-mdpi/udb_ic_btn_cancel_disabled.png
+SHA1-Digest: cruG1B9ZBcSjju8Z02V9ILqlUPk=
+
+Name: assets/files/EnglishUS-full.htm
+SHA1-Digest: VZbslvalgRQMV5lcYOqJAl8vpf0=
+
+Name: assets/keyboards/display6_SwypeLogoIcon-PT.png
+SHA1-Digest: uuUf5gDuqwVH4ROQaqLaOVtWb4E=
+
+Name: assets/keyboards/display8_emoticonprimary.png
+SHA1-Digest: e1ujQmCGHak1FBVDe+xhvc6NGCQ=
+
+Name: assets/keyboards/wcw_right_ls_HD720.png
+SHA1-Digest: CKbfOyPZclTmzgGGloaJB52u9ec=
+
+Name: res/xml-v11/selectlanguagepreference.xml
+SHA1-Digest: /oIYgSWbBSf8h5ZF5Xkf6J+ks2E=
+
+Name: assets/keyboards/display7_arrowright.png
+SHA1-Digest: UHbSH3cgMQGb1vudSa5m1/m09jU=
+
+Name: assets/keyboards/display5_emoticonprimary.png
+SHA1-Digest: 0QZPu1vZ7tWspiszbi2FFe05q5g=
+
+Name: assets/keyboards/display2_selbutton_9patch.png
+SHA1-Digest: uQuOdxcaJyD6K8FurxLDEs05kq8=
+
+Name: assets/files/Vietnamese_DoubleLetters.png
+SHA1-Digest: nyU0sGo3bvmf9e4/15v/GJJ/fX0=
+
+Name: assets/keyboards/display5_SwypeIconGlobe.png
+SHA1-Digest: 4xW5eBYSgeH9hiILaMPkA4dYNVo=
+
+Name: assets/keyboards/wcw_right_pt_HVGA.png
+SHA1-Digest: o1CC5FXUAMVR2avkJb0uIT4L+2A=
+
+Name: res/drawable-ldpi/udb_ic_btn_done.png
+SHA1-Digest: ExWRzhwmqGfvM3Do38NL+xm2hfk=
+
+Name: res/drawable-mdpi/udb_ic_btn_remove.png
+SHA1-Digest: i/7QOi8UB/Byv+zNMJuCMUGbZig=
+
+Name: res/drawable-mdpi/udb_ic_btn_done.png
+SHA1-Digest: SHLzLv4swrt/r4jmm8gv26XDLJ8=
+
+Name: assets/keyboards/display6_emoticonprimary.png
+SHA1-Digest: l+mSW/aCoT4eyWf1Cpj/WEw3lVc=
+
+Name: assets/keyboards/display7_caps.png
+SHA1-Digest: nujYCJLL+NWUGZFYa6kR+F/BKKo=
+
+Name: assets/keyboards/display2_arrowleft.png
+SHA1-Digest: WMh8EGd2ByVgBNnfzSVWcJ9/2Os=
+
+Name: assets/keyboards/display5_textbutton_9patch.png
+SHA1-Digest: 21B6/X6RaLQcWEnB707QH9ctZgg=
+
+Name: assets/keyboards/display5_emoticonsecondary.png
+SHA1-Digest: SB6OUo8aN1JxpxDBJTxDFIfpg48=
+
+Name: assets/keyboards/display5_shifted.png
+SHA1-Digest: RqUQIh51JO8R+3DxZNyCoeuZ6Ls=
+
+Name: assets/keyboards/display6_arrowleft.png
+SHA1-Digest: O/0oV8S13bfN9tcgfHT9W6RdElk=
+
+Name: assets/files/EnglishUS_Capitalization.png
+SHA1-Digest: KLW63PqwB5wKu0Ixx/MSW9Y6mpc=
+
+Name: assets/keyboards/display2_arrowright.png
+SHA1-Digest: WxhReuNwYHPaGQRYmP7F+p5eRrs=
+
+Name: res/drawable-hdpi/voice_listening_2.png
+SHA1-Digest: tEWP+vDDObMZYKudwoqbEND/f88=
+
+Name: assets/keyboards/display7_backspace_sm.png
+SHA1-Digest: +7x26seOS1o8jZhkoEvCer7Q12E=
+
+Name: assets/keyboards/display2_backspace_sm.png
+SHA1-Digest: X7zwITalrZ2wjWWbQlJeF8ECa8E=
+
+Name: assets/keyboards/display6_selbutton_9patch.png
+SHA1-Digest: PNzvOf1xVwkWfro23N8i0AI5IsU=
+
+Name: res/drawable-ldpi/udb_ic_btn_add.png
+SHA1-Digest: +TTSTX4uFivc2LCxcDQtOzZsdyA=
+
+Name: assets/keyboards/display2_icon_Dragon-LS.png
+SHA1-Digest: /BnsYahevysuWbqYsU6dsHuQYPw=
+
+Name: assets/keyboards/display7_delete.png
+SHA1-Digest: hmh5GslctmPck2Xp/9JrjgnlmAo=
+
+Name: assets/keyboards/display8_emoticonsecondary.png
+SHA1-Digest: a54qLuZYDApETRZKKW5RuQw2X+M=
+
+Name: assets/keyboards/wcw_popup_right_QVGA.png
+SHA1-Digest: ismoevibZhvXM9YBcn4B3RAtr70=
+
+Name: res/drawable-hdpi/hwcl_light_add.png
+SHA1-Digest: BujmXs4lpg5fLPw1mBafWYBhA28=
+
+Name: res/drawable-hdpi/ic_settings_preferences.png
+SHA1-Digest: BEitRLQQ21hrHvyC8PE4PUhTblc=
+
+Name: assets/keyboards/display5_SwypeNoSpaceOverlay.png
+SHA1-Digest: f0C0R8jCCjv7mO87X2Y4GmXtauM=
+
+Name: assets/keyboards/display1_symbols_etching_2.png
+SHA1-Digest: h1C5ksAgAB7vo4kFh32fLFEMCfg=
+
+Name: res/drawable-hdpi/udb_ic_btn_done.png
+SHA1-Digest: 12tblDqx34xGtSHmqoh0AUaTgi0=
+
+Name: assets/files/Spanish_TeachWord.png
+SHA1-Digest: 6DrNK8xvThPzZ1eEFFnEOiazQKM=
+
+Name: res/drawable-hdpi/udb_ic_btn_selectall.png
+SHA1-Digest: MLnBkvOvmisES3UVO9c4AhY9NdA=
+
+Name: assets/keyboards/display0_icon_Dragon-LS.png
+SHA1-Digest: vuyzi16XOO/ldWX/pKBXUxWASe8=
+
+Name: assets/keyboards/display7_SwypeIconGlobe.png
+SHA1-Digest: bx/KviiCakCDDeGy7eqfX2zzBCA=
+
+Name: res/layout/addon_list_item.xml
+SHA1-Digest: cmvEoxrG4FIxN2C6msltuFpmAHw=
+
+Name: assets/keyboards/display3_capsbutton_9patch.png
+SHA1-Digest: +h8otixwF1ViEq3E4Rch4YjLc3g=
+
+Name: assets/keyboards/display8_SwypeNoSpaceOverlay.png
+SHA1-Digest: UWTNevillTfdXE1faTGuTbe9XpI=
+
+Name: assets/keyboards/display6_SwypeNoSpaceOverlay.png
+SHA1-Digest: 0j/nZ8w5SUKEbbF1NEBDhU8yTmE=
+
+Name: assets/keyboards/wcw_left_pt_HVGA.png
+SHA1-Digest: M2cplSYu87kBoBuSELi9dSIGnQw=
+
+Name: assets/keyboards/display4_icon_Dragon.png
+SHA1-Digest: vuyzi16XOO/ldWX/pKBXUxWASe8=
+
+Name: assets/keyboards/display8_background_9patch.png
+SHA1-Digest: B1ME1OC/Ymtp+RH03lrz/7dCJ0I=
+
+Name: assets/files/inactivelang.txt
+SHA1-Digest: 2jmj7l5rSw0yVb/vlWAYkK/YBwk=
+
+Name: res/drawable/voice_working_animation.xml
+SHA1-Digest: 8KPic2sev0T84DQdDkBP8ViZENY=
+
+Name: assets/files/icon_down.png
+SHA1-Digest: nbLhrZjOAPEcInVhRy1CTd4woCw=
+
+Name: assets/keyboards/display4_arrowleft.png
+SHA1-Digest: FBlV3OQaVCQHghibIURGhJKIX4U=
+
+Name: assets/keyboards/display3_SwypeLogoIcon-LS.png
+SHA1-Digest: e9f5BnB1Vx9VUjTqhPMsQfsSG2s=
+
+Name: assets/keyboards/display8_backspaceword_sm.png
+SHA1-Digest: EAQ0oBNMZvXy8gx2NHELim5UyJU=
+
+Name: assets/files/Italian.cpe.bin
+SHA1-Digest: d9xYrZMrVKh72rfF1VG9fCZqrzQ=
+
+Name: res/drawable-large-mdpi/udb_ic_btn_remove.png
+SHA1-Digest: i/7QOi8UB/Byv+zNMJuCMUGbZig=
+
+Name: res/drawable-hdpi/hwcl_dark_add.png
+SHA1-Digest: eiXFpvBtBFlDEUByfYOnZjYYj7I=
+
+Name: assets/keyboards/wcw_divider_ls_QVGA.png
+SHA1-Digest: IwLpDhbDjETK+lCB7Ck8h7N/hMA=
+
+Name: assets/keyboards/wcw_popup_middle_QVGA.png
+SHA1-Digest: EPpj5NattIHcuZnSciPk6v7oezM=
+
+Name: res/drawable-hdpi/next_ic_arrow_disabled.png
+SHA1-Digest: YMPlvh9w8o8YdJVpcpr1Br+vFlE=
+
+Name: assets/keyboards/display3_backspaceword_edit.png
+SHA1-Digest: mI0Yr9lp9G6BdkkMcKu8TpSsEQo=
+
+Name: assets/keyboards/display4_backspace.png
+SHA1-Digest: GATI6iGkW277SWg/BIvgIChlwFk=
+
+Name: assets/keyboards/display6_backspaceword.png
+SHA1-Digest: oXoJLwz8L6nxvk7t+egiybU8fzA=
+
+Name: res/drawable/message_body_background.xml
+SHA1-Digest: G4IRso8b2Lxvgqwe4nMUnTA72ls=
+
+Name: assets/files/Spanish_DoubleLetters.png
+SHA1-Digest: 86bV01mPS0EnB2OrYUXZcTFsFuo=
+
+Name: assets/keyboards/display8_textbutton_9patch.png
+SHA1-Digest: RDE5h9xYHjZrWoIj2TaDc+TPd0A=
+
+Name: res/drawable-hdpi/hwcl_greenhighlight_pressed.xml
+SHA1-Digest: BqUjY5qsujwNEnxeGo+iBlI9knc=
+
+Name: assets/keyboards/display7_backspaceword.png
+SHA1-Digest: 9KDC0zsCfFd14Z6xTP3bGQM3qZ0=
+
+Name: res/anim/fade_admination.xml
+SHA1-Digest: WJsCwPMDRhwpZxnHBqBMTe3Xvjw=
+
+Name: res/drawable-hdpi/voice_listening_0.png
+SHA1-Digest: KZCMM6FpH4BTdtxtaiJP5A9lCfM=
+
+Name: assets/keyboards/display3_space_9patch.png
+SHA1-Digest: 1g3324FrV9INti3RliMYjd/G9u0=
+
+Name: assets/keyboards/display6_background_9patch.png
+SHA1-Digest: IgaGstrU9I0/CAK6GeFES5CUSgo=
+
+Name: assets/files/Vietnamese.htm
+SHA1-Digest: SJMq4ReraADGjdNt6XYrCrmsWHE=
+
+Name: res/xml/addonpreference.xml
+SHA1-Digest: 1JpsKVCPoxseSXMM3lO9extnob4=
+
+Name: assets/keyboards/display4_SwypeReturnKeyIcon.png
+SHA1-Digest: ZFesD0P2wUNpTclbi6NqKplh4og=
+
+Name: res/drawable-hdpi/hwcl_dark_tapped.xml
+SHA1-Digest: IdDq7omJINKRbB6VFslocvRfTxM=
+
+Name: res/drawable-mdpi/warning.png
+SHA1-Digest: oGXv3IY4Ss2Q2Bk2AEyJSAdjfu0=
+
+Name: assets/keyboards/display4_symbols_etching_1.png
+SHA1-Digest: d9rYJLN9BQvexNcVuZMdGM4WmXI=
+
+Name: res/drawable/voice_cancel_button_states.xml
+SHA1-Digest: 8f7NyVBkLtGXxQrtNcw/gMxgneM=
+
+Name: AndroidManifest.xml
+SHA1-Digest: AhakowKYOwEjgQ75yGWsDYgeZVU=
+
+Name: assets/keyboards/display1_delete.png
+SHA1-Digest: u0ogO1ooGweGP7sjjhrPuZDfHrQ=
+
+Name: res/raw/beep.mp3
+SHA1-Digest: fiw/Xerl6aRqeh7r3KQcHShBMww=
+
+Name: assets/keyboards/display1_arrowleft.png
+SHA1-Digest: 9YwJ7lL6doVC9aUbEl4UPl6BNQI=
+
+Name: assets/keyboards/display6_backspaceword_edit.png
+SHA1-Digest: oXoJLwz8L6nxvk7t+egiybU8fzA=
+
+Name: assets/keyboards/display4_shifted.png
+SHA1-Digest: az5Cf30Xn39budFH3WOiH/MKnJY=
+
+Name: res/layout/addon_eula_view.xml
+SHA1-Digest: TywQFglXkNmC6fT5iUQ13tWOX1Y=
+
+Name: assets/files/Spanish_SelectWord.png
+SHA1-Digest: yVnUUwzse+7Rfimeb6fXeZ4uDm0=
+
+Name: assets/files/Swype_key_orange.png
+SHA1-Digest: aXWwowjnX29D2tltJuxkh3AWZkA=
+
+Name: assets/keyboards/display6_tab.png
+SHA1-Digest: z7XDLBdsbHszupYxTfxGudpdarE=
+
+Name: assets/keyboards/display8_arrowup.png
+SHA1-Digest: OgfiGR08jNndUumlYGM8gmZuPks=
+
+Name: res/drawable-hdpi/ic_settings_dictionary.png
+SHA1-Digest: SJCPc92V8sYRSSyEoEhZ67pusKs=
+
+Name: res/drawable/udb_btn_add.xml
+SHA1-Digest: ov7+2edy6Fv3LCkrQ3wKr/e6rC0=
+
+Name: res/drawable-ldpi/hwcl_swype_key_icon.png
+SHA1-Digest: iexfRBWUe0ZzN9SOfmYI8kst+H4=
+
+Name: res/drawable-hdpi/hwcl_light_divider.xml
+SHA1-Digest: m/qt9qZtFhhR1NUyfZ8mzuKwfkg=
+
+Name: assets/files/display8_SwypeScreen.ini
+SHA1-Digest: 5FEatstOkSpdGIeuoDs2yOjLOkY=
+
+Name: res/drawable-ldpi/udb_ic_btn_delete_disabled.png
+SHA1-Digest: slvJ44lS0bqKTocs490rmGszBn0=
+
+Name: assets/keyboards/display4_background_9patch.png
+SHA1-Digest: B1ME1OC/Ymtp+RH03lrz/7dCJ0I=
+
+Name: classes.dex
+SHA1-Digest: nrZmbildsiR0t/9T+RZ+afTvB7w=
+
+Name: res/raw/speech_info.xml
+SHA1-Digest: LvwcWsWGCV9T+fg48ChI6CC264U=
+
+Name: assets/keyboards/display3_emoticonprimary.png
+SHA1-Digest: 0QZPu1vZ7tWspiszbi2FFe05q5g=
+
+Name: assets/keyboards/display0_SwypeLogoIcon-PT.png
+SHA1-Digest: e9f5BnB1Vx9VUjTqhPMsQfsSG2s=
+
+Name: assets/keyboards/display8_SwypeLogoIcon-LS.png
+SHA1-Digest: Ao24+M92L+a6sYXZV4MK/PPeuRo=
+
+Name: assets/keyboards/wcw_popup_left_HVGA.png
+SHA1-Digest: a744uVYtgeNEdfE536RpmB22Y0M=
+
+Name: assets/keyboards/display2_symbols_etching_1.png
+SHA1-Digest: 3NCK4atiS0ZKSzBuniI0mIftl/M=
+
+Name: res/layout/voice_keyboard.xml
+SHA1-Digest: icisR5PKUOTfQry9jUd0PkHaWXA=
+
+Name: assets/keyboards/display4_SwypeLogoIcon_5Row.png
+SHA1-Digest: e9f5BnB1Vx9VUjTqhPMsQfsSG2s=
+
+Name: assets/keyboards/display6_funcbutton_9patch.png
+SHA1-Digest: HNdiFofY2VtuTeCtGBVT5tvJ2W4=
+
+Name: res/drawable-hdpi/hwcl_light_tapped.xml
+SHA1-Digest: fGslCGkcMYma/bIU4CT57v3fzzg=
+
+Name: assets/keyboards/wcw_popup_right_HD720.png
+SHA1-Digest: PaTg2Jnt9Myei6XgT8ykB7GRlNI=
+
+Name: res/xml/preferences.xml
+SHA1-Digest: 0bE2Y+SlllhwTBgSy6DYqTJKoQI=
+
+Name: assets/keyboards/display5_arrowdown.png
+SHA1-Digest: K5Tmw1fBYhhxQjPy/JCsCSolHO8=
+
+Name: assets/keyboards/display0_arrowdown.png
+SHA1-Digest: K5Tmw1fBYhhxQjPy/JCsCSolHO8=
+
+Name: assets/keyboards/display6_SwypeLogoIcon_5Row.png
+SHA1-Digest: e9f5BnB1Vx9VUjTqhPMsQfsSG2s=
+
+Name: res/xml/selectlanguagepreference.xml
+SHA1-Digest: fy7J7kZ44MEtfLwxa/uNcBpgeoc=
+
+Name: assets/keyboards/display7_emoticonsecondary.png
+SHA1-Digest: 2m73h6sIWLAu4eG2Kq4ek8sNxLw=
+
+Name: res/raw/learn_more.htm
+SHA1-Digest: IN0NuVJRta1EcMHDFFQFPVsjI/g=
+
+Name: res/drawable-mdpi/udb_ic_btn_done_disabled.png
+SHA1-Digest: OHjqdjLdmQVedV1lIAgXTKy5LTw=
+
+Name: assets/keyboards/wcw_more_VGA.png
+SHA1-Digest: aoWyW2iUflBlpq7jeXB7+np61Rc=
+
+Name: assets/keyboards/display5_backspace.png
+SHA1-Digest: +7x26seOS1o8jZhkoEvCer7Q12E=
+
+Name: assets/keyboards/display3_shifted.png
+SHA1-Digest: RqUQIh51JO8R+3DxZNyCoeuZ6Ls=
+
+Name: res/xml/connectprivacypreferences.xml
+SHA1-Digest: nq9QfuDvd625qh4CmMKYEDwBf2k=
+
+Name: res/drawable-hdpi/voice_working_1.png
+SHA1-Digest: /pfWBymEEgX22wSOXG4Sn2ZJ/tE=
+
+Name: assets/keyboards/display6_backspace_sm.png
+SHA1-Digest: TsJ2fxgQ6a0Fk2B/tVv0IPATuw0=
+
+Name: assets/keyboards/display3_arrowdown.png
+SHA1-Digest: K5Tmw1fBYhhxQjPy/JCsCSolHO8=
+
+Name: res/xml/connectpreferences.xml
+SHA1-Digest: w8yv4DnAOvS3JFe5sPQvX3D4hAE=
+
+Name: assets/keyboards/display4_SwypeNoSpaceOverlay.png
+SHA1-Digest: f0C0R8jCCjv7mO87X2Y4GmXtauM=
+
+Name: assets/keyboards/display7_glow.png
+SHA1-Digest: WpYZjvfxrmFcf9M5j2B/4j6kUmE=
+
+Name: assets/keyboards/display8_SwypeLogoIcon_5Row.png
+SHA1-Digest: tP6mw/MTWY2+LuweZUwndC05dqQ=
+
+Name: assets/keyboards/display1_SwypeIconGlobe.png
+SHA1-Digest: 6Nafr7j8ustEZN2qS0pvyi3LwPM=
+
+Name: assets/keyboards/display1_backspace.png
+SHA1-Digest: odM0wJ5c4nDWq7wL3RYp15qBZMo=
+
+Name: res/xml/settings.xml
+SHA1-Digest: AGeuTlqCjf23Kdi4x5VyvPKf0+o=
+
+Name: assets/keyboards/display3_funcbutton_9patch.png
+SHA1-Digest: u2TZ7et4bAqVvM0Qeg/kaS4T3QU=
+
+Name: res/drawable-hdpi/ic_settings_help.png
+SHA1-Digest: WkAW4Hib/CQZy/+tniioPh2JQ4g=
+
+Name: assets/keyboards/display2_arrowdown.png
+SHA1-Digest: IvdgljXn6Ge2aNISWNEHmQ8RRv0=
+
+Name: res/drawable/eula_body_background.xml
+SHA1-Digest: G4IRso8b2Lxvgqwe4nMUnTA72ls=
+
+Name: assets/keyboards/display0_icon_Dragon.png
+SHA1-Digest: vuyzi16XOO/ldWX/pKBXUxWASe8=
+
+Name: assets/keyboards/display1_unshifted.png
+SHA1-Digest: 1ZdGimz9nmwMsmO9oh99L0JWFs0=
+
+Name: res/drawable-mdpi/hwcl_light_lock_icon.png
+SHA1-Digest: LK1ItESpiOGVbl+heWafHw9kWVM=
+
+Name: assets/keyboards/display2_caps.png
+SHA1-Digest: a9gpTx0vZ4N4cmfIrbrAp5SCACA=
+
+Name: assets/files/Edit-PT-Latin1.zkb.le
+SHA1-Digest: 4xcqzSmtZdjz/ihkOb1ohnrnngo=
+
+Name: assets/keyboards/display0_SwypeLogoIcon_5Row.png
+SHA1-Digest: FYrUd34GJAurVGLHUaeogCUGClg=
+
+Name: assets/keyboards/display0_backspace.png
+SHA1-Digest: +7x26seOS1o8jZhkoEvCer7Q12E=
+
+Name: assets/keyboards/display1_background_9patch.png
+SHA1-Digest: B1ME1OC/Ymtp+RH03lrz/7dCJ0I=
+
+Name: assets/keyboards/display7_symbols_etching_1.png
+SHA1-Digest: 5WPbVduMT1sq5LYvTvOy6P5/Ioo=
+
+Name: assets/keyboards/display0_funcbutton_9patch.png
+SHA1-Digest: u2TZ7et4bAqVvM0Qeg/kaS4T3QU=
+
+Name: assets/files/display4_SwypeScreen.ini
+SHA1-Digest: FgfNeKraP+XAoncQFHG1ZCx3bsc=
+
+Name: assets/files/Edit-PT-Vietnamese.zkb.le
+SHA1-Digest: WNSdpuGJYgdk9+bwnStBSrFXF8Q=
+
+Name: assets/keyboards/display8_arrowdown.png
+SHA1-Digest: 7TZrUauO9Ts3Rqd5et87eTw23R4=
+
+Name: res/drawable-ldpi/udb_ic_btn_cancel_disabled.png
+SHA1-Digest: pBmIc/N5mvgmNDgeLPtnmQhog68=
+
+Name: assets/files/config.dat
+SHA1-Digest: MS60BsGZW91Q2GJltajaKsazTK4=
+
+Name: assets/files/SwypeLogo.png
+SHA1-Digest: 3v7OhprXHaFbwvCDlr5TUNNE6gE=
+
+Name: res/drawable-hdpi/ic_connect_logo.png
+SHA1-Digest: m1bA0u5Wa7mqGlTpdyhh66Ht/2A=
+
+Name: assets/keyboards/display1_capsbutton_9patch.png
+SHA1-Digest: uQuOdxcaJyD6K8FurxLDEs05kq8=
+
+Name: assets/keyboards/display7_arrowup.png
+SHA1-Digest: KLKp8xoP69bmLUMcVRgZJglfUTU=
+
+Name: assets/files/German.cpe.bin
+SHA1-Digest: c/2uIrBRmM/d3OaAdGslNjBtc+4=
+
+Name: assets/keyboards/wcw_left_ls_HVGA.png
+SHA1-Digest: zDiwWmhMtdHo1bBfl8UO2rB7yD4=
+
+Name: assets/files/Vietnamese_WhatIsSwype.png
+SHA1-Digest: Qg1+0zte/9LlzT/bXGyyIpDQah0=
+
+Name: res/drawable-hdpi/voice_button_background.png
+SHA1-Digest: 9Yl/ny9wu/MOwnDFNTfPAQxWliU=
+
+Name: res/drawable/swypelogo.png
+SHA1-Digest: y3wYXsR1oWpDkkSlcMnQFJNub54=
+
+Name: res/drawable-mdpi/udb_ic_btn_delete_disabled.png
+SHA1-Digest: mtkMWcsvi3YUCLiBz0Jg999px/8=
+
+Name: assets/keyboards/display4_backspaceword_sm.png
+SHA1-Digest: gndgWaGaMjOqoR59H80GGLDBvCA=
+
+Name: assets/keyboards/display3_icon_Dragon-LS.png
+SHA1-Digest: vuyzi16XOO/ldWX/pKBXUxWASe8=
+
+Name: assets/keyboards/display6_symbols_etching_1.png
+SHA1-Digest: IUjcTWMkDvHzc2/9jBSCIfEsuRY=
+
+Name: assets/keyboards/display4_space_9patch.png
+SHA1-Digest: Tenjhxk/q8kkTicAh5RlVyeiFzQ=
+
+Name: assets/keyboards/wcw_right_pt_QVGA.png
+SHA1-Digest: qJe7jI7ivmoXAErsClTsdaaqhNI=
+
+Name: assets/keyboards/display2_backspace.png
+SHA1-Digest: +ef7VLC5DMH99/8Fd5zFyVjcEKA=
+
+Name: assets/keyboards/display0_SwypeIconGlobe.png
+SHA1-Digest: 4xW5eBYSgeH9hiILaMPkA4dYNVo=
+
+Name: assets/keyboards/display5_unshifted.png
+SHA1-Digest: xTSUdjovGuwlOdYBFy16znmYblM=
+
+Name: assets/keyboards/display5_glow.png
+SHA1-Digest: WpYZjvfxrmFcf9M5j2B/4j6kUmE=
+
+Name: assets/keyboards/display8_glow.png
+SHA1-Digest: WpYZjvfxrmFcf9M5j2B/4j6kUmE=
+
+Name: assets/keyboards/display4_caps.png
+SHA1-Digest: I6lLyZoX1M0Okmxl+jE7lQ9vMOU=
+
+Name: res/xml/connectlicensepreferences.xml
+SHA1-Digest: DHhhYKHZnPpjIEMuusA0CmFX0WY=
+
+Name: res/drawable-hdpi/udb_ic_btn_remove_disabled.png
+SHA1-Digest: cUfzzHiIyPeCvYakdpo1tZesZYU=
+
+Name: assets/keyboards/wcw_left_pt_HD720.png
+SHA1-Digest: w2iIUHC/xa5kd5/LIlyRNQvgOG0=
+
+Name: assets/keyboards/display7_selbutton_9patch.png
+SHA1-Digest: mtybD9R9tYr6bS4fJmRoDNuJ4QQ=
+
+Name: assets/keyboards/display2_unshifted.png
+SHA1-Digest: sN70QjsJzeL2fm6J3/9GXo0H/Zg=
+
+Name: res/drawable-large-mdpi/udb_ic_btn_add_disabled.png
+SHA1-Digest: hVHXWJbCQc+bzDdEF0QqiU2/0JE=
+
+Name: assets/keyboards/wcw_middle_ls_QVGA.png
+SHA1-Digest: gM2xv61uGC2wxyPQlFSIMI3SloU=
+
+Name: assets/keyboards/wcw_popup_middle_HD720.png
+SHA1-Digest: ALiBF5/Ak7sQp7wZbFcFyDzUulM=
+
+Name: assets/files/display1_SwypeScreen.ini
+SHA1-Digest: /OHK89KMrbayKpVjJqsZJDXr3DM=
+
+Name: res/layout/udb_list_item.xml
+SHA1-Digest: mOWhZTxHuqDRVgYzcJ8iIqSA5mg=
+
+Name: assets/files/Spanish_WhatIsSwype.png
+SHA1-Digest: VgJqOgYAyn0rSy86hoY3sxLEikM=
+
+Name: assets/files/French.cpe.bin
+SHA1-Digest: GYYPyMJ5RQVlGgChTj4knTu1QVM=
+
+Name: assets/keyboards/display6_textbutton_9patch.png
+SHA1-Digest: TEFVaOCGebW1wS/ZN7r7XPLiVz4=
+
+Name: assets/keyboards/display2_funcbutton_9patch.png
+SHA1-Digest: P0+BBPkFaAGMupGUQhbAiv5TikI=
+
+Name: res/xml/wordsuggestionpreference_mgd.xml
+SHA1-Digest: 4Nea4D04XF0tRBrWeoXfm4MAsZs=
+
+Name: assets/keyboards/wcw_left_pt_VGA.png
+SHA1-Digest: w2iIUHC/xa5kd5/LIlyRNQvgOG0=
+
+Name: assets/keyboards/wcw_more_HVGA.png
+SHA1-Digest: 4NK4t4SxoXvwnZdr8GwLJ7Axevc=
+
+Name: assets/files/Spanish-full.htm
+SHA1-Digest: C7cVG7fK8dUT1a10wLWvVfGTYpA=
+
+Name: assets/keyboards/display5_selbutton_9patch.png
+SHA1-Digest: mtybD9R9tYr6bS4fJmRoDNuJ4QQ=
+
+Name: assets/keyboards/display7_backspace.png
+SHA1-Digest: TKYHUSCkX2ZbqOM1ywBxSeXgiLY=
+
+Name: res/drawable-hdpi/ic_settings_inputmethod.png
+SHA1-Digest: 1M2rTXQHxWlGzxF7AMwq7HtcjGY=
+
+Name: res/drawable-hdpi/hwcl_dark_pressed.xml
+SHA1-Digest: axptFzLO/hv+Nsp+3vgIMHfcndo=
+
+Name: res/drawable-hdpi/warning.png
+SHA1-Digest: NOhongOGxmCSgwKBCa6PgpPAh1g=
+
+Name: assets/keyboards/display0_backspaceword_edit.png
+SHA1-Digest: mI0Yr9lp9G6BdkkMcKu8TpSsEQo=
+
+Name: assets/keyboards/display1_emoticonsecondary.png
+SHA1-Digest: knoodgkOMd5Y+HuXV2F2OdwUGs8=
+
+Name: res/drawable-hdpi/hwcl_light_pressed.xml
+SHA1-Digest: doWSpR8joY25qNRP7Cu7ZIBJA9w=
+
+Name: assets/files/license.dat
+SHA1-Digest: Y+tPGoi65YBnS1cIdboReyrManQ=
+
+Name: assets/keyboards/display7_icon_Dragon-LS.png
+SHA1-Digest: VJcCJvY3ifgEuF5OkyG1Q3T65U0=
+
+Name: res/xml/managelanguagespreferences.xml
+SHA1-Digest: 1F4Y5dUnHG9c06lSUkXWYiWijY0=
+
+Name: assets/keyboards/display0_arrowleft.png
+SHA1-Digest: 5JRGJTO7g4edGQQ9r/FL7UwMklU=
+
+Name: assets/files/backspace_key.png
+SHA1-Digest: m8XxJdOcKBFeylzuenSMJlTQRIo=
+
+Name: assets/keyboards/display6_shifted.png
+SHA1-Digest: SEi73OKAiBe/FTtiMrdDLy154EM=
+
+Name: assets/keyboards/display8_tab.png
+SHA1-Digest: sIqk6K8ZVDoomMne4MYgfRu10Ic=
+
+Name: assets/keyboards/display5_icon_Dragon.png
+SHA1-Digest: vuyzi16XOO/ldWX/pKBXUxWASe8=
+
+Name: assets/keyboards/display8_capsbutton_9patch.png
+SHA1-Digest: uQuOdxcaJyD6K8FurxLDEs05kq8=
+
+Name: res/drawable-large-mdpi/udb_ic_btn_cancel_disabled.png
+SHA1-Digest: cruG1B9ZBcSjju8Z02V9ILqlUPk=
+
+Name: assets/keyboards/display6_icon_Dragon.png
+SHA1-Digest: RYP2g8mvvmyH37iFbw2mL206jUw=
+
+Name: res/drawable-large-mdpi/udb_ic_btn_delete_disabled.png
+SHA1-Digest: mtkMWcsvi3YUCLiBz0Jg999px/8=
+
+Name: assets/keyboards/display6_backspaceword_sm.png
+SHA1-Digest: cFjITyxod/b0ktSpiqYbdLvcyRI=
+
+Name: assets/files/EnglishUS.cpe.bin
+SHA1-Digest: 7m0aVd2V3efpY3EzSM53ebxjLZQ=
+
+Name: assets/keyboards/display2_arrowup.png
+SHA1-Digest: urha+RyAvPKlI3OqMhnuQbTDcqM=
+
+Name: assets/keyboards/display1_emoticonprimary.png
+SHA1-Digest: e1ujQmCGHak1FBVDe+xhvc6NGCQ=
+
+Name: assets/keyboards/display5_caps.png
+SHA1-Digest: 7tSrfPSv074nKjoplmIrHary5UQ=
+
+Name: assets/keyboards/display3_SwypeIconGlobe.png
+SHA1-Digest: aAavfJkem+h4ptC/O7APnZEEEAU=
+
+Name: assets/keyboards/display2_SwypeNoSpaceOverlay.png
+SHA1-Digest: v580UjpdAH55+9AmMHLJFthZxjA=
+
+Name: assets/keyboards/display4_unshifted.png
+SHA1-Digest: Bl0wRdkoRb+G4W9MZy8yPRHpPOw=
+
+Name: assets/keyboards/display7_tab.png
+SHA1-Digest: R7BVsFZZGJgakTrEI93KzWCwYbM=
+
+Name: assets/files/display3_SwypeScreen.ini
+SHA1-Digest: VoDOgPX2cHkhLudDABBbD5HnqWo=
+
+Name: assets/keyboards/display3_backspaceword_sm.png
+SHA1-Digest: Rbs6yfnhxHfXJ69qqg6Tee0CsEo=
+
+Name: assets/keyboards/display6_SwypeLogoIcon-LS.png
+SHA1-Digest: Iz86upvWvAvI7hvJVgqah8cmpbw=
+
+Name: assets/keyboards/display3_arrowright.png
+SHA1-Digest: pliKO12FBkbN3YWel/KGxxUjSJE=
+
+Name: res/drawable-hdpi/udb_ic_btn_add.png
+SHA1-Digest: X0IE+uvNXFsMv57rrb9/TUh4Dt8=
+
+Name: res/layout/message_view.xml
+SHA1-Digest: vsrVCHiuDtgLAa4V5V03AHQnuWs=
+
+Name: assets/keyboards/display4_backspaceword_edit.png
+SHA1-Digest: 1VPbEUXESs4fq3kSf9B1eoGudPk=
+
+Name: assets/keyboards/display4_backspaceword.png
+SHA1-Digest: 1VPbEUXESs4fq3kSf9B1eoGudPk=
+
+Name: res/layout/message_list_header.xml
+SHA1-Digest: QedpTcvEjA5A65EfQSTqbuBaaWs=
+
+Name: res/drawable/hwcl_light_lock.xml
+SHA1-Digest: M8fv1IWKuPJ5X6LASRlsM3g/I/M=
+
+Name: assets/keyboards/wcw_prev_QVGA.png
+SHA1-Digest: wheUDFI8F2ReQhF+A9AWP6N/DYw=
+
+Name: assets/keyboards/display1_SwypeNoSpaceOverlay.png
+SHA1-Digest: UWTNevillTfdXE1faTGuTbe9XpI=
+
+Name: assets/keyboards/display3_emoticonsecondary.png
+SHA1-Digest: SB6OUo8aN1JxpxDBJTxDFIfpg48=
+
+Name: assets/keyboards/display5_SwypeLogoIcon-LS.png
+SHA1-Digest: e9f5BnB1Vx9VUjTqhPMsQfsSG2s=
+
+Name: assets/keyboards/wcw_middle_ls_HD720.png
+SHA1-Digest: GpUGepKqqrsZbHtF+R+Ru2l7uJU=
+
+Name: res/drawable-hdpi/voice_not_ready.png
+SHA1-Digest: opMZGcYBr+InwiMJ//Kw37p17hA=
+
+Name: assets/keyboards/display1_arrowup.png
+SHA1-Digest: Gn/Gq+cuVMiq0M3N7t9hMsQ8NQ8=
+
+Name: res/drawable-large-mdpi/udb_ic_btn_selectall.png
+SHA1-Digest: MLnBkvOvmisES3UVO9c4AhY9NdA=
+
+Name: assets/keyboards/wcw_popup_right_HVGA.png
+SHA1-Digest: jB1LbOxtyS6qamz0SX8F37/RwGo=
+
+Name: assets/keyboards/wcw_popup_left_HD720.png
+SHA1-Digest: ePKIUGMlmgqQat7yTbZoBu4ghbo=
+
+Name: assets/keyboards/display1_SwypeLogoIcon_5Row.png
+SHA1-Digest: aq9C4kG9YjY6aerDDjHh9oerfGg=
+
+Name: res/layout/language_item.xml
+SHA1-Digest: /XYkoFh3g2lnydia8ho7z3OFsEY=
+
+Name: res/drawable-hdpi/voice_listening_1.png
+SHA1-Digest: /WtMue6sqxOQ8CKJ+IaBN0FcHKA=
+
+Name: assets/files/Vietnamese_Capitalization.png
+SHA1-Digest: w37e3FVrmX66V+XBi2UxGl8AEvA=
+
+Name: res/drawable-ldpi/warning.png
+SHA1-Digest: 9b8bmjJxtPDORvKxTLbXY6nQ0Es=
+
+Name: assets/keyboards/display2_symbols_etching_2.png
+SHA1-Digest: AXM9TageSZXdqZbAaHqVO7I3krw=
+
+Name: assets/keyboards/display1_icon_Dragon-LS.png
+SHA1-Digest: kaZ7tdP6+RylDhkXaJqRrFbeFc0=
+
+Name: assets/keyboards/display5_backspaceword_edit.png
+SHA1-Digest: mI0Yr9lp9G6BdkkMcKu8TpSsEQo=
+
+Name: assets/keyboards/display8_numbutton_9patch.png
+SHA1-Digest: SlgIs00baF5Y7WkGZDUl3KAzpoE=
+
+Name: assets/keyboards/wcw_left_ls_VGA.png
+SHA1-Digest: Y7VStGdWdxhX1OwAyFzqIKobrYQ=
+
+Name: res/drawable-hdpi/next_ic_arrow.png
+SHA1-Digest: 7JnepOE2E9JnKP7V0EkicBpMb1c=
+
+Name: assets/keyboards/display6_capsbutton_9patch.png
+SHA1-Digest: /47mzPB7EU1rGwIgmyMVs2niYmM=
+
+Name: res/drawable-ldpi/hwcl_light_add.png
+SHA1-Digest: ONfne67102YnZi73JeVgODNARF4=
+
+Name: res/drawable-hdpi/voice_working_0.png
+SHA1-Digest: YaLImAfpy34hdGAXFccZmsp72Kk=
+
+Name: res/drawable-mdpi/udb_ic_btn_cancel.png
+SHA1-Digest: V21yj2m/KRJ4xiVEUlKv4wSkMZQ=
+
+Name: assets/keyboards/display4_capsbutton_9patch.png
+SHA1-Digest: Q3X7pBjulnVSJ31vk+C5Bo0CFBg=
+
+Name: res/drawable/udb_btn_selectall.xml
+SHA1-Digest: k5PMqNtk1WgXc88o1+IcJEkQH58=
+
+Name: assets/keyboards/display5_symbols_etching_1.png
+SHA1-Digest: d9rYJLN9BQvexNcVuZMdGM4WmXI=
+
+Name: assets/keyboards/display8_backspaceword_edit.png
+SHA1-Digest: 53sNpfbiXTNebJseRlLIFC4iUgs=
+
+Name: assets/keyboards/display6_symbols_etching_2.png
+SHA1-Digest: ddbF7I7LRkkmElY95TmwWRto3rY=
+
+Name: assets/keyboards/display6_SwypeIconGlobe.png
+SHA1-Digest: Z4Ds9mBQ43bF+/DvLab85n1CBy4=
+
+Name: res/drawable-ldpi/udb_ic_btn_remove_disabled.png
+SHA1-Digest: Iwm4ONwfqjVPG4DknkTV1dpI0vg=
+
+Name: assets/keyboards/wcw_prev_HVGA.png
+SHA1-Digest: jd1BIJufX/5waVXJDxLtNejMfK4=
+
+Name: assets/keyboards/display0_backspaceword.png
+SHA1-Digest: mI0Yr9lp9G6BdkkMcKu8TpSsEQo=
+
+Name: assets/keyboards/display6_arrowright.png
+SHA1-Digest: K3L2mOOqiITfSF2GqxY4Mo65ICY=
+
+Name: res/xml-v11/settings.xml
+SHA1-Digest: oqII6Jv7p9ROugydogIWAMH6/vs=
+
+Name: res/drawable-large-mdpi/udb_ic_btn_done_disabled.png
+SHA1-Digest: OHjqdjLdmQVedV1lIAgXTKy5LTw=
+
+Name: assets/files/right_arrow_orange.png
+SHA1-Digest: r/I8SBuZMgS6/b0L49nsJNyLZk8=
+
+Name: res/drawable/udb_btn_done.xml
+SHA1-Digest: pokblXM0svw0aHy7po5ovNhGjBw=
+
+Name: assets/keyboards/display0_caps.png
+SHA1-Digest: 7tSrfPSv074nKjoplmIrHary5UQ=
+
+Name: assets/keyboards/display8_unshifted.png
+SHA1-Digest: 1ZdGimz9nmwMsmO9oh99L0JWFs0=
+
+Name: res/drawable-mdpi/hwcl_dark_add.png
+SHA1-Digest: KBis226zn+us1jJbrCDhQekSuuQ=
+
+Name: assets/keyboards/display3_arrowleft.png
+SHA1-Digest: 5JRGJTO7g4edGQQ9r/FL7UwMklU=
+
+Name: assets/keyboards/display0_delete.png
+SHA1-Digest: 31yV6IdytszwgThwqnFIzp0aN84=
+
+Name: assets/keyboards/display8_selbutton_9patch.png
+SHA1-Digest: uQuOdxcaJyD6K8FurxLDEs05kq8=
+
+Name: assets/keyboards/display3_background_9patch.png
+SHA1-Digest: B1ME1OC/Ymtp+RH03lrz/7dCJ0I=
+
+Name: assets/files/display2_SwypeScreen.ini
+SHA1-Digest: gLCDuGNWMuoQn+xw9Dg3my4z4D4=
+
+Name: assets/keyboards/display7_textbutton_9patch.png
+SHA1-Digest: 21B6/X6RaLQcWEnB707QH9ctZgg=
+
+Name: assets/keyboards/display7_SwypeLogoIcon-LS.png
+SHA1-Digest: iauEvFhvQ56Vb3yvbjLcvXak7g8=
+
+Name: assets/keyboards/display3_SwypeReturnKeyIcon.png
+SHA1-Digest: yhuLv9FTPWRAbXQafLAS48ved0M=
+
+Name: res/drawable/next_arrow.xml
+SHA1-Digest: xf5oD0irLwjnK4Qa4IKbVIS6Kc8=
+
+Name: assets/keyboards/display0_SwypeNoSpaceOverlay.png
+SHA1-Digest: f0C0R8jCCjv7mO87X2Y4GmXtauM=
+
+Name: assets/keyboards/display8_backspace_sm.png
+SHA1-Digest: xiQAhenBAHSfuis7qQ2ciH4Z5eQ=
+
+Name: assets/keyboards/display3_glow.png
+SHA1-Digest: WpYZjvfxrmFcf9M5j2B/4j6kUmE=
+
+Name: res/xml/messagespreference.xml
+SHA1-Digest: TbuW51mIA0laz95Odz2nwBUkX2A=
+
+Name: res/drawable-hdpi/udb_ic_btn_cancel_disabled.png
+SHA1-Digest: 8QhkLoB/FKQY1MQM4/7uvad3+Pc=
+
+Name: assets/keyboards/display8_arrowright.png
+SHA1-Digest: xGzYqsDmuUMlqJLvECZyZmrsR1s=
+
+Name: assets/keyboards/display2_SwypeLogoIcon_5Row.png
+SHA1-Digest: tP6mw/MTWY2+LuweZUwndC05dqQ=
+
+Name: assets/keyboards/display1_SwypeLogoIcon-PT.png
+SHA1-Digest: oaqIBzjhXccqBpt2yTttUjmnOlU=
+
+Name: assets/files/SwypePut.png
+SHA1-Digest: ZA1fkI6oLEllz4JMZUrtQmFxLPQ=
+
+Name: assets/keyboards/display3_symbols_etching_2.png
+SHA1-Digest: ddbF7I7LRkkmElY95TmwWRto3rY=
+
+Name: assets/keyboards/display0_shifted.png
+SHA1-Digest: X0aXzg0ik/xAxrLCB6GxrkG1Ehg=
+
+Name: res/anim/fade_in_animation.xml
+SHA1-Digest: Hy2DpFoe29iieJigetgVAGUXxAo=
+
+Name: assets/keyboards/display3_delete.png
+SHA1-Digest: 31yV6IdytszwgThwqnFIzp0aN84=
+
+Name: res/layout/message_list_item.xml
+SHA1-Digest: CNKiUSqGFszlHMNXyiCdgKwtZZQ=
+
+Name: res/drawable-ldpi/udb_ic_btn_done_disabled.png
+SHA1-Digest: DGiUHHe5NCE/WbOPoKzgSC/1XvY=
+
+Name: assets/keyboards/display1_arrowdown.png
+SHA1-Digest: 7TZrUauO9Ts3Rqd5et87eTw23R4=
+
+Name: res/drawable/refresh_icon.png
+SHA1-Digest: B2v+WThucMwFLjJOPG3Pii8Al9U=
+
+Name: assets/files/Qwerty-LS-Latin1.zkb.le
+SHA1-Digest: WQTofPaYKWTwQUSPKmn41y1SI7Q=
+
+Name: assets/keyboards/display5_backspaceword.png
+SHA1-Digest: mI0Yr9lp9G6BdkkMcKu8TpSsEQo=
+
+Name: assets/keyboards/display7_space_9patch.png
+SHA1-Digest: Tenjhxk/q8kkTicAh5RlVyeiFzQ=
+
+Name: res/drawable-ldpi/udb_ic_btn_delete.png
+SHA1-Digest: t9qp6dYSScAo0m+zr3Vj3MzIEAA=
+
+Name: assets/keyboards/display3_SwypeLogoIcon_5Row.png
+SHA1-Digest: FYrUd34GJAurVGLHUaeogCUGClg=
+
+Name: assets/keyboards/display5_capsbutton_9patch.png
+SHA1-Digest: Q3X7pBjulnVSJ31vk+C5Bo0CFBg=
+
+Name: assets/keyboards/display0_SwypeReturnKeyIcon.png
+SHA1-Digest: yhuLv9FTPWRAbXQafLAS48ved0M=
+
+Name: assets/keyboards/display4_backspace_sm.png
+SHA1-Digest: YzCCB9aCQrtmVtAppNPqeTxX1EI=
+
+Name: assets/keyboards/display1_glow.png
+SHA1-Digest: WpYZjvfxrmFcf9M5j2B/4j6kUmE=
+
+Name: assets/keyboards/display8_space_9patch.png
+SHA1-Digest: uWmb8MvwODq0oKPprev9lQcklqQ=
+
+Name: res/layout/connect_preference_icon.xml
+SHA1-Digest: +PUPNRVyNPFJ4yAZP0HYIGBAzfY=
+
+Name: res/layout/choiceview.xml
+SHA1-Digest: QT3FV1JIOr7ZBhUfk4gYJnvhaug=
+
+Name: assets/keyboards/display6_arrowup.png
+SHA1-Digest: UKRblXMsQISf9hurJg0ndyrwWOc=
+
+Name: assets/keyboards/display6_emoticonsecondary.png
+SHA1-Digest: zzEdNkpiTs2GrsGHyh7uSx56BQ4=
+
+Name: assets/keyboards/display2_SwypeLogoIcon-LS.png
+SHA1-Digest: Ao24+M92L+a6sYXZV4MK/PPeuRo=
+
+Name: assets/keyboards/display8_funcbutton_9patch.png
+SHA1-Digest: P0+BBPkFaAGMupGUQhbAiv5TikI=
+
+Name: assets/keyboards/display4_SwypeIconGlobe.png
+SHA1-Digest: aAavfJkem+h4ptC/O7APnZEEEAU=
+
+Name: res/drawable/udb_btn_remove.xml
+SHA1-Digest: J8cG1y8+FxUcZ3GhN0DFGAm3RZ8=
+
+Name: res/drawable-mdpi/hwcl_dark_lock_icon.png
+SHA1-Digest: f03+FGJ2HxRXGGEqHJjFvYnepnw=
+
+Name: assets/keyboards/wcw_right_ls_HVGA.png
+SHA1-Digest: oEbTh7tJB1IWA4Sp7azrItksGWs=
+
+Name: assets/files/InfoIcon.png
+SHA1-Digest: dYsY6/pEeKCTUrIlbKJ/xOLslGE=
+
+Name: assets/keyboards/wcw_right_ls_QVGA.png
+SHA1-Digest: Vl7FjnTfqOBlsWCyIjMn1Wp/STE=
+
+Name: assets/files/KoreanCJ_WhatIsSwype.png
+SHA1-Digest: m/bxC3c9wGHAAbDTUUxkC1N8DTM=
+
+Name: res/drawable-mdpi/hwcl_swype_key_icon.png
+SHA1-Digest: oAX5K8Cv3Y1ISb2Aaft/EfxcyoE=
+
+Name: assets/keyboards/wcw_right_pt_VGA.png
+SHA1-Digest: KvEmrnNWLxR4XxCQaZsv0QsOZbw=
+
+Name: assets/keyboards/display3_backspace.png
+SHA1-Digest: +7x26seOS1o8jZhkoEvCer7Q12E=
+
+Name: assets/keyboards/display1_caps.png
+SHA1-Digest: KrvbxVhOCo4vbiNhju471yQHwfk=
+
+Name: res/drawable-hdpi/udb_ic_btn_delete.png
+SHA1-Digest: vK9xVjEBu7KHkuKnM3lTpvbHbmU=
+
+Name: assets/files/Vietnamese-full.htm
+SHA1-Digest: N0wXjYUq2OIvhCj+gzUWxjtDUyg=
+
+Name: assets/files/SwLogo.png
+SHA1-Digest: e9f5BnB1Vx9VUjTqhPMsQfsSG2s=
+
+Name: assets/keyboards/wcw_left_ls_HD720.png
+SHA1-Digest: c3MWh9CJuc1DXPlsQCywZVKKMnY=
+
+Name: assets/keyboards/display1_shifted.png
+SHA1-Digest: f1Pmr2bzT9qtGSVSizObR7UajX4=
+
+Name: assets/keyboards/display1_numbutton_9patch.png
+SHA1-Digest: SlgIs00baF5Y7WkGZDUl3KAzpoE=
+
+Name: assets/keyboards/display2_capsbutton_9patch.png
+SHA1-Digest: uQuOdxcaJyD6K8FurxLDEs05kq8=
+
+Name: assets/keyboards/display5_funcbutton_9patch.png
+SHA1-Digest: b0C/wpSCg83Azr9YcMw6LRbv8go=
+
+Name: res/drawable-hdpi/udb_ic_btn_remove.png
+SHA1-Digest: DU8lcT9JypO/rBQoBQ0p71hHu0I=
+
+Name: assets/keyboards/display4_textbutton_9patch.png
+SHA1-Digest: 21B6/X6RaLQcWEnB707QH9ctZgg=
+
+Name: assets/keyboards/display4_emoticonprimary.png
+SHA1-Digest: IPiInRJz9qSKWrECfqbeahPrgwI=
+
+Name: res/drawable-hdpi/voice_button_background_pressed.png
+SHA1-Digest: yCPi2yX0RNaWRdSuaA9WGvtfkj8=
+
+Name: assets/keyboards/display8_icon_Dragon.png
+SHA1-Digest: /BnsYahevysuWbqYsU6dsHuQYPw=
+
+Name: assets/keyboards/display1_tab.png
+SHA1-Digest: sIqk6K8ZVDoomMne4MYgfRu10Ic=
+
+Name: assets/keyboards/display1_icon_Dragon.png
+SHA1-Digest: kaZ7tdP6+RylDhkXaJqRrFbeFc0=
+
+Name: assets/keyboards/display7_SwypeLogoIcon_5Row.png
+SHA1-Digest: cyuHYvdNcQw4Sa8oObyBGZHAQ8o=
+
+Name: assets/keyboards/display0_glow.png
+SHA1-Digest: WpYZjvfxrmFcf9M5j2B/4j6kUmE=
+
+Name: assets/files/languages.lst
+SHA1-Digest: mlThbibbzOqzTJczqtw3nrBVsBw=
+
+Name: res/layout/seekbarlayout.xml
+SHA1-Digest: rkZxiWNB5hcDJBeq34OZNW1vmqM=
+
+Name: res/drawable/udb_btn_delete.xml
+SHA1-Digest: nFpgiCScrymHroX9LV7rY2fHGb0=
+
+Name: assets/files/Numbers-PT-Vietnamese.zkb.le
+SHA1-Digest: VocERbp6htqnLQ1rTvifCm6nF6k=
+
+Name: assets/keyboards/display4_glow.png
+SHA1-Digest: WpYZjvfxrmFcf9M5j2B/4j6kUmE=
+
+Name: assets/keyboards/display1_selbutton_9patch.png
+SHA1-Digest: uQuOdxcaJyD6K8FurxLDEs05kq8=
+
+Name: assets/keyboards/display1_backspaceword.png
+SHA1-Digest: 53sNpfbiXTNebJseRlLIFC4iUgs=
+
+Name: assets/keyboards/display6_backspace.png
+SHA1-Digest: SU27k86sWYcvwQwjmClN69wo7Tk=
+
+Name: assets/keyboards/display3_textbutton_9patch.png
+SHA1-Digest: /hXaHrgny9NFjSL/VdQi9CExEYQ=
+
+Name: assets/files/Edit-LS-Latin1.zkb.le
+SHA1-Digest: LDah3K2CTd3l4hG4WgQZ2Yp1aeM=
+
+Name: assets/keyboards/wcw_middle_ls_VGA.png
+SHA1-Digest: T4Gx+VWkil8D/fUlbrKTQfmlHU4=
+
+Name: assets/keyboards/wcw_popup_middle_HVGA.png
+SHA1-Digest: VXJMCg5qqsKcx6RUm3n15c7gc74=
+
+Name: assets/files/versionupdate.txt
+SHA1-Digest: jH/Y8n8u4o5ehBQ3RmsSncNUYSY=
+
+Name: res/layout/udb_edit.xml
+SHA1-Digest: e5mtZlAOnKU8EZ31EmQfmjmLN54=
+
+Name: res/drawable-hdpi/voice_background.9.png
+SHA1-Digest: +d8pbrIwV7M8OBRj2O6EPIXl0i8=
+
+Name: assets/keyboards/wcw_divider_ls_HVGA.png
+SHA1-Digest: 7ZlVW7+Qrws6LAKUZqkJm8kLYKI=
+
+Name: assets/keyboards/display5_numbutton_9patch.png
+SHA1-Digest: r5kmaDBNVBhjjuYwVjHUyKY9/PI=
+
+Name: assets/keyboards/display5_tab.png
+SHA1-Digest: 5r/i9jxLxknyu48n0Uj4oPsUAvE=
+
+Name: assets/keyboards/display5_space_9patch.png
+SHA1-Digest: Tenjhxk/q8kkTicAh5RlVyeiFzQ=
+
+Name: assets/keyboards/display0_numbutton_9patch.png
+SHA1-Digest: lGDgSQFo+l5PudhnubYEye4ffG0=
+
+Name: res/layout/languagemanager.xml
+SHA1-Digest: aDOieiDlhdKnGm+JWyaY9t15BWA=
+
+Name: assets/files/EnglishUS_DoubleLetters.png
+SHA1-Digest: 7fn9GvXU5MUqsr+N722oHgV0d+A=
+
+Name: res/drawable/progress_bar.xml
+SHA1-Digest: gWyWykou5XW3mxiGDTLoj5kkMQs=
+
+Name: assets/keyboards/wcw_divider_ls_VGA.png
+SHA1-Digest: A58IisEqtS2UoHtBMG41yAK2MlA=
+
+Name: res/drawable-hdpi/hwcl_greenhighlight_divider.xml
+SHA1-Digest: 5DJ94cpJB/9J4kmHPX75mMdKmRo=
+
+Name: assets/keyboards/display2_space_9patch.png
+SHA1-Digest: 1g3324FrV9INti3RliMYjd/G9u0=
+
+Name: res/drawable-hdpi/prev_ic_arrow_disabled.png
+SHA1-Digest: 3ww2HMA7APkKVYl6vPjJ/D5uLZ8=
+
+Name: assets/files/Spanish.zdb.le
+SHA1-Digest: gjZwaupIaKrYPa3rlglVFgcJolw=
+
+Name: assets/keyboards/display4_arrowup.png
+SHA1-Digest: iofQb5rU8PjbTbGKgKkgZiBo4YQ=
+
+Name: assets/keyboards/display0_arrowright.png
+SHA1-Digest: pliKO12FBkbN3YWel/KGxxUjSJE=
+
+Name: assets/keyboards/display2_SwypeLogoIcon-PT.png
+SHA1-Digest: qRgfKK9/cF/tZHb75ixnpKN8ve8=
+
+Name: res/drawable-mdpi/udb_ic_btn_add_disabled.png
+SHA1-Digest: hVHXWJbCQc+bzDdEF0QqiU2/0JE=
+
+Name: assets/keyboards/display4_arrowright.png
+SHA1-Digest: pehpvKi7XLNJBa9+iUr0BA7Eq3o=
+
+Name: assets/files/helplanguages.lst
+SHA1-Digest: Umz84IqHB7mJxpJwJzOo5f4j1SI=
+
+Name: assets/files/Numbers-LS-Vietnamese.zkb.le
+SHA1-Digest: iF3gPZO0KMfB3wIeIZ96HePOVec=
+
+Name: res/drawable-mdpi/udb_ic_btn_delete.png
+SHA1-Digest: 10u0Y6yz2VrI4riOzxLxZ4M5v30=
+
+Name: assets/keyboards/display2_glow.png
+SHA1-Digest: WpYZjvfxrmFcf9M5j2B/4j6kUmE=
+
+Name: res/drawable-ldpi/udb_ic_btn_cancel.png
+SHA1-Digest: ZTSGMJekYIpfZt3Nyhr9lhq75k8=
+
+Name: assets/keyboards/display2_textbutton_9patch.png
+SHA1-Digest: RDE5h9xYHjZrWoIj2TaDc+TPd0A=
+
+Name: assets/keyboards/display5_backspaceword_sm.png
+SHA1-Digest: Rbs6yfnhxHfXJ69qqg6Tee0CsEo=
+
+Name: assets/keyboards/display3_caps.png
+SHA1-Digest: 7tSrfPSv074nKjoplmIrHary5UQ=
+
+Name: assets/files/Spanish_Capitalization.png
+SHA1-Digest: vjSkk2dWlSgfX+5OV0fsrdzSdV8=
+
+Name: assets/keyboards/display2_emoticonsecondary.png
+SHA1-Digest: 2mVoCgpPCd39U6QN6DJjVd8oLr0=
+
+Name: assets/keyboards/display7_funcbutton_9patch.png
+SHA1-Digest: b0C/wpSCg83Azr9YcMw6LRbv8go=
+
+Name: assets/keyboards/wcw_left_pt_QVGA.png
+SHA1-Digest: BGxKiOTtAKMCniNSfOgDgQIXsZI=
+
+Name: assets/keyboards/wcw_prev_VGA.png
+SHA1-Digest: NbktlTZC2LLe4OKwVQ9/Ac/xhMQ=
+
+Name: assets/keyboards/display8_symbols_etching_2.png
+SHA1-Digest: h1C5ksAgAB7vo4kFh32fLFEMCfg=
+
+Name: assets/keyboards/display3_selbutton_9patch.png
+SHA1-Digest: S68BRZg0NECJSvx/k4qgAzeqvH8=
+
+Name: assets/files/display7_SwypeScreen.ini
+SHA1-Digest: +b1ka+sMXGdbnpOsSZ6IDCvVwIA=
+
+Name: assets/keyboards/display6_space_9patch.png
+SHA1-Digest: Tenjhxk/q8kkTicAh5RlVyeiFzQ=
+
+Name: assets/keyboards/wcw_prev_HD720.png
+SHA1-Digest: NbktlTZC2LLe4OKwVQ9/Ac/xhMQ=
+
+Name: assets/files/Numbers-LS-Latin1.zkb.le
+SHA1-Digest: HxDpiifDKm0yblAwPfoL9fbvAu0=
+
+Name: assets/keyboards/display8_shifted.png
+SHA1-Digest: f1Pmr2bzT9qtGSVSizObR7UajX4=
+
+Name: resources.arsc
+SHA1-Digest: RUTqAGMl+tmAOxBaAORlthC0cGs=
+
+Name: assets/keyboards/display1_textbutton_9patch.png
+SHA1-Digest: RDE5h9xYHjZrWoIj2TaDc+TPd0A=
+
+Name: assets/files/rob_langdata.json
+SHA1-Digest: JxArFSxhz9+hFit1F7dnHEdermc=
+
+Name: res/raw/privacy_policy.htm
+SHA1-Digest: IN0NuVJRta1EcMHDFFQFPVsjI/g=
+
+Name: assets/keyboards/display6_numbutton_9patch.png
+SHA1-Digest: TEFVaOCGebW1wS/ZN7r7XPLiVz4=
+
+Name: res/layout/udb_delete.xml
+SHA1-Digest: M6qZn6VFHIpnnmzHvRv6hocjIoo=
+
+Name: assets/keyboards/display1_backspaceword_sm.png
+SHA1-Digest: EAQ0oBNMZvXy8gx2NHELim5UyJU=
+
+Name: assets/keyboards/display2_backspaceword.png
+SHA1-Digest: j7j4L3xViA++TlHxa5PVOWDHdZY=
+
+Name: assets/keyboards/display5_delete.png
+SHA1-Digest: 31yV6IdytszwgThwqnFIzp0aN84=
+
+Name: assets/keyboards/display3_SwypeNoSpaceOverlay.png
+SHA1-Digest: f0C0R8jCCjv7mO87X2Y4GmXtauM=
+
+Name: res/drawable-hdpi/hwcl_greenhighlight_background.xml
+SHA1-Digest: DmEmsPxj+KfOS+k10OCIzqdm9wA=
+
+Name: assets/keyboards/display2_emoticonprimary.png
+SHA1-Digest: e1ujQmCGHak1FBVDe+xhvc6NGCQ=
+
+Name: assets/keyboards/wcw_more_HD720.png
+SHA1-Digest: aoWyW2iUflBlpq7jeXB7+np61Rc=
+
+Name: assets/keyboards/display4_funcbutton_9patch.png
+SHA1-Digest: b0C/wpSCg83Azr9YcMw6LRbv8go=
+
+Name: assets/keyboards/display5_icon_Dragon-LS.png
+SHA1-Digest: vuyzi16XOO/ldWX/pKBXUxWASe8=
+
+Name: assets/keyboards/wcw_popup_right_VGA.png
+SHA1-Digest: nnqqApF1AUtkWmlX48OLTMvxTUs=
+
+Name: assets/keyboards/display2_backspaceword_sm.png
+SHA1-Digest: 8aPPWDed6dBBzP7dmLQNdxs9mIk=
+
+Name: assets/keyboards/display8_symbols_etching_1.png
+SHA1-Digest: 6wUyTXrucsM7P+HL5uTGRDhQwis=
+
+Name: res/drawable-hdpi/hwcl_light_lock_icon.png
+SHA1-Digest: nlXCus8yZ86nT3ILose6DpwqP9Q=
+
+Name: res/drawable/prev_arrow.xml
+SHA1-Digest: HRjqgxzWoElWcSOQGDeq96Q+LFU=
+
+Name: assets/keyboards/display8_backspace.png
+SHA1-Digest: odM0wJ5c4nDWq7wL3RYp15qBZMo=
+
+Name: assets/keyboards/display0_tab.png
+SHA1-Digest: 5r/i9jxLxknyu48n0Uj4oPsUAvE=
+
+Name: res/drawable/icon.png
+SHA1-Digest: 3yz5rOlj/JYy9aEZHnUAAf+Qyhk=
+
+Name: assets/files/spacebar.png
+SHA1-Digest: arbV9YscwX2tqmorCQZxf6rhAvg=
+
+Name: assets/keyboards/display1_arrowright.png
+SHA1-Digest: xGzYqsDmuUMlqJLvECZyZmrsR1s=
+
+Name: assets/keyboards/display0_capsbutton_9patch.png
+SHA1-Digest: +h8otixwF1ViEq3E4Rch4YjLc3g=
+
+Name: assets/keyboards/display0_emoticonprimary.png
+SHA1-Digest: 0QZPu1vZ7tWspiszbi2FFe05q5g=
+
+Name: assets/keyboards/display8_caps.png
+SHA1-Digest: KrvbxVhOCo4vbiNhju471yQHwfk=
+
+Name: assets/keyboards/display5_arrowup.png
+SHA1-Digest: O0vp7ik4Ls3O6q/dnBA9EHZZazg=
+
+Name: assets/files/SwKey-New.png
+SHA1-Digest: Mv+j/dGEDmoGVXEBDDmSKd0OdJ8=
+
+Name: res/drawable/voice_listening_animation.xml
+SHA1-Digest: rNddaEruSqCpzeAR/qw6UfMlE9I=
+
+Name: assets/keyboards/display0_SwypeLogoIcon-LS.png
+SHA1-Digest: e9f5BnB1Vx9VUjTqhPMsQfsSG2s=
+
+Name: res/layout/intro.xml
+SHA1-Digest: 7IfNVMgms9BMIa3J5S8qw0JlA28=
+
+Name: assets/keyboards/display5_SwypeLogoIcon-PT.png
+SHA1-Digest: e9f5BnB1Vx9VUjTqhPMsQfsSG2s=
+
+Name: res/drawable-ldpi/hwcl_light_lock_icon.png
+SHA1-Digest: RFwn26zxVYxK1+lRp9+9C7Gsrwg=
+
+Name: res/layout/inputview.xml
+SHA1-Digest: yDPnGfReVKE08lBOg9FIOQ45Q88=
+
+Name: assets/keyboards/display0_backspaceword_sm.png
+SHA1-Digest: Rbs6yfnhxHfXJ69qqg6Tee0CsEo=
+
+Name: assets/keyboards/display0_background_9patch.png
+SHA1-Digest: B1ME1OC/Ymtp+RH03lrz/7dCJ0I=
+
+Name: assets/files/Vietnamese_SelectWord.png
+SHA1-Digest: GnltmT2WDGtz7DS6t/X8aPoYPc4=
+
+Name: assets/keyboards/display4_numbutton_9patch.png
+SHA1-Digest: r5kmaDBNVBhjjuYwVjHUyKY9/PI=
+
+Name: assets/keyboards/display6_caps.png
+SHA1-Digest: ntTLIkVxoXmg3mdnCLz1e3HTcPM=
+
+Name: assets/keyboards/display8_SwypeLogoIcon-PT.png
+SHA1-Digest: qRgfKK9/cF/tZHb75ixnpKN8ve8=
+
+Name: assets/keyboards/display0_symbols_etching_1.png
+SHA1-Digest: IUjcTWMkDvHzc2/9jBSCIfEsuRY=
+
+Name: assets/keyboards/display7_SwypeLogoIcon-PT.png
+SHA1-Digest: Q2+o51BbJob1ceO2eb45JS6HXWQ=
+
+Name: res/drawable-ldpi/udb_ic_btn_add_disabled.png
+SHA1-Digest: ctTia4VuSZdSgin1YiPJpFsZsoY=
+
+Name: res/drawable-hdpi/voice_listening_3.png
+SHA1-Digest: KSkD2f+iBq6+vntX4s+sCVEAln0=
+
+Name: assets/keyboards/display4_delete.png
+SHA1-Digest: ocjuen32Su32oTNaFXmyRJwxBHs=
+
+Name: assets/files/shift.png
+SHA1-Digest: 2jGOurBPCOG/NTyslGn6rko4hAY=
+
+Name: assets/keyboards/display2_icon_Dragon.png
+SHA1-Digest: gDPq5yQizWPa58MLjcC116p1Ngc=
+
+Name: assets/keyboards/display0_selbutton_9patch.png
+SHA1-Digest: S68BRZg0NECJSvx/k4qgAzeqvH8=
+
+Name: assets/keyboards/wcw_middle_pt_VGA.png
+SHA1-Digest: eFkV8vKiZGul852/DiN96a3FZgs=
+
+Name: assets/keyboards/display4_tab.png
+SHA1-Digest: Yt16pdKwcyh6vVZ+uWV10dMpNJo=
+
+Name: assets/keyboards/display3_backspaceword.png
+SHA1-Digest: mI0Yr9lp9G6BdkkMcKu8TpSsEQo=
+
+Name: assets/keyboards/display4_selbutton_9patch.png
+SHA1-Digest: mtybD9R9tYr6bS4fJmRoDNuJ4QQ=
+
+Name: assets/keyboards/display3_tab.png
+SHA1-Digest: 5r/i9jxLxknyu48n0Uj4oPsUAvE=
+
+Name: assets/files/SwypeFastSloppy.png
+SHA1-Digest: noLxfYcPz05ZGhY5nOtjPY8kjHU=
+
+Name: assets/files/EnglishUS.htm
+SHA1-Digest: KhSGAzNqs9Q5bL2x0LaapDqsqEw=
+
+Name: res/drawable-large-mdpi/udb_ic_btn_remove_disabled.png
+SHA1-Digest: G3xdQUuPPT7QMh247w8sUgPttlM=
+
+Name: res/layout/main.xml
+SHA1-Digest: X7HwUch7FV54U7t9yTFIFZo7O4w=
+
+Name: assets/keyboards/display6_arrowdown.png
+SHA1-Digest: L3ocjyrP5PS0udw0Po0C0b1blhY=
+
+Name: assets/files/EnglishUK.cpe.bin
+SHA1-Digest: iduI5x5M0h1ctDsqBMsuSnCH0kY=
+
+Name: res/layout-v11/language_item.xml
+SHA1-Digest: QpVtsO8FAk6efpOz/l2gV/yOeyM=
+
+Name: assets/files/EnglishUS.zdb.le
+SHA1-Digest: Av02pYEwaK2+JTXByX3Q68Ugm94=
+
+Name: res/drawable-hdpi/hwcl_light_background.xml
+SHA1-Digest: 9iEPOUeEQ+n7+sf2Qwju1DPNJ3w=
+
+Name: res/drawable/hwcl_dark_lock.xml
+SHA1-Digest: TtJ+rorNryZgnlCG+qzHw3fb73Q=
+
+Name: lib/armeabi/libSwypeCore.3.26.92.39125.so
+SHA1-Digest: ny0I14o320m0rZyFBO7LXd2hVkk=
+
+Name: assets/keyboards/display7_background_9patch.png
+SHA1-Digest: B1ME1OC/Ymtp+RH03lrz/7dCJ0I=
+
+Name: assets/keyboards/display4_arrowdown.png
+SHA1-Digest: DhcYlO1VDuPcB9y29jW1k8ECAs4=
+
+Name: assets/keyboards/display8_SwypeIconGlobe.png
+SHA1-Digest: VArhJJyX1N0skbGK0MZYQKo+KmY=
+
+Name: lib/armeabi/libnmsp_speex.so
+SHA1-Digest: rgmO+eaj75rcbY2C2VDDekOnhWo=
+
+Name: assets/keyboards/display0_backspace_sm.png
+SHA1-Digest: YzCCB9aCQrtmVtAppNPqeTxX1EI=
+
+Name: res/layout/tutorialvideo.xml
+SHA1-Digest: FHEanx31bK8iMVzfRXqzogQOC5c=
+
+Name: assets/files/EnglishUS_WhatIsSwype.png
+SHA1-Digest: I9VoJVvz8gdHQzNgibtMGMJQrRs=
+
+Name: assets/files/Vietnamese.zdb.le
+SHA1-Digest: KJhfSzZ/u2xBKG+mzPZy2No8Wzg=
+
+Name: assets/keyboards/display7_arrowdown.png
+SHA1-Digest: L1MtPYBx9hSmn4SLy+j3n6i4pnw=
+
+Name: assets/keyboards/display6_SwypeReturnKeyIcon.png
+SHA1-Digest: j98sI6rXMVnkq422/U5oM7I+4u8=
+
+Name: assets/keyboards/display2_SwypeReturnKeyIcon.png
+SHA1-Digest: bk+pWI5yEtbc5jzagCBP65eLzbw=
+
+Name: assets/keyboards/wcw_divider_ls_HD720.png
+SHA1-Digest: hZ0A7srtl7eI/da1RljJT0bnf1c=
+
+Name: assets/files/icon_up.png
+SHA1-Digest: RvtbAciJ5MBYlTenXLD6HiaMPaQ=
+
+Name: assets/keyboards/display7_backspaceword_edit.png
+SHA1-Digest: 9KDC0zsCfFd14Z6xTP3bGQM3qZ0=
+
+Name: res/drawable-hdpi/udb_ic_btn_add_disabled.png
+SHA1-Digest: s3uee6n1OpW0R4GSuQJ8Px9N9B8=
+
+Name: assets/keyboards/wcw_middle_ls_HVGA.png
+SHA1-Digest: ZewTes7vAWFbL1WiZLxXBLcrmjk=
+
+Name: assets/keyboards/display7_SwypeReturnKeyIcon.png
+SHA1-Digest: uVubQsO1+oRYwE4sBMDj285OlC0=
+
+Name: assets/keyboards/display7_backspaceword_sm.png
+SHA1-Digest: gndgWaGaMjOqoR59H80GGLDBvCA=
+
+Name: res/layout/versiondialog.xml
+SHA1-Digest: Xyieez0E6YtYPtscV5jL8jeSB6E=
+
+Name: assets/keyboards/display6_unshifted.png
+SHA1-Digest: 5gLXZ9IcsjF4OF7lR1Skc1ssZ6g=
+
+Name: res/drawable-hdpi/hwcl_swype_key_icon.png
+SHA1-Digest: 6W07VyKrWE/8KTJcjehoTHHe/wE=
+
+Name: assets/keyboards/display4_SwypeLogoIcon-PT.png
+SHA1-Digest: uuUf5gDuqwVH4ROQaqLaOVtWb4E=
+
+Name: res/drawable-ldpi/hwcl_dark_add.png
+SHA1-Digest: ml5JJ4eo5SYHdSitZqVmUdqs4JQ=
+
+Name: assets/keyboards/display7_arrowleft.png
+SHA1-Digest: BsqU49aBeJtm9smADBSYed5fVLM=
+
+Name: assets/keyboards/display4_SwypeLogoIcon-LS.png
+SHA1-Digest: Iz86upvWvAvI7hvJVgqah8cmpbw=
+
+Name: assets/keyboards/wcw_middle_pt_HVGA.png
+SHA1-Digest: Q56mowBMJaOlUfUMaB6W4EstbxU=
+
+Name: assets/files/EnglishUS_SelectWord.png
+SHA1-Digest: OhnZv3QqBRXBSBZJMQicwuqXeD0=
+
+Name: res/drawable-hdpi/hwcl_dark_background.9.png
+SHA1-Digest: ikEc7ovmksFuurHUJE+0HlsKtN0=
+
+Name: res/drawable-hdpi/prev_ic_arrow.png
+SHA1-Digest: egJswLb7c6Ihydi/VaIigWEbBFw=
+
+Name: assets/keyboards/display4_symbols_etching_2.png
+SHA1-Digest: BwTZLRCO4nQJnOYy6z54YQdzCmA=
+

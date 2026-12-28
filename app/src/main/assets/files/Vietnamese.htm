@@ -1,0 +1,1742 @@
+﻿﻿
+<~A>
+<html>
+<head>
+<meta content='True' name='HandheldFriendly' />
+<meta content='width=device-width; initial-scale=1.0; maximum-scale=1.0; user-scalable=0;' name='viewport' />
+<meta name='viewport' content='width=device-width' />
+
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+<meta content="True" name="HandheldFriendly" />
+<meta content="width=device-width; initial-scale=1.0; maximum-scale=1.0; user-scalable=0;" name="viewport" />
+<meta name="viewport" content="width=device-width" />
+<script type="text/javascript">
+function toggle(id){
+ul = "ul_" + id;
+img = "img_" + id;
+ulElement = document.getElementById(ul);
+imgElement = document.getElementById(img);
+if (ulElement){
+if (ulElement.className == "closed"){
+ulElement.className = "open";
+imgElement.src = "icon_up.png";
+}
+else{
+ulElement.className = "closed";
+imgElement.src = "icon_down.png";
+}
+}
+}
+function collapse(id) {
+var e = document.getElementById(id);
+if(e.style.display == 'block')
+e.style.display = 'none';
+else
+e.style.display = 'block';
+}
+</script>
+<style type="text/css">
+* {
+margin: 0;
+padding: 0;
+}
+a:link {
+text-decoration: none;
+}
+body {
+background: #ddd;
+font-family: Arial, Droid Sans, sans-serif;
+width: auto;
+margin: 5px 10px;
+}
+.open {
+display: block;
+}
+.closed, .more, .sub {
+display: none;
+}
+p.tips {
+display: block;
+padding: 0;
+margin: 5px 0;
+}
+.screenshot {
+width: 50%;
+max-width: 500px;
+text-align: center;
+}
+.closed, .open {
+text-align: center;
+width: 100%;
+padding-bottom: 10px;
+}
+.closed p, .open p {
+text-align: left;
+padding: 10px;
+font-size: 0.95em;
+}
+#container {
+min-width: 100px;
+max-width: 100%;
+margin: 5px auto;
+}
+#container #inside {
+margin: 10 px auto; max-width: 550px;
+}
+.swypehelp { 
+-moz-box-shadow: inset 0px 1px 0px 0px #858585;
+-webkit-box-shadow: inset 0px 1px 0px 0px #858585;
+box-shadow: inset 0px 1px 0px 0px #858585;
+background: -webkit-gradient( linear, left top, left bottom, color-stop(0.05, #595959), color-stop(1, #1f1f1f) );
+background: -moz-linear-gradient( center top, #595959 5%, #1f1f1f 100% );
+filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#595959', endColorstr='#1f1f1f');
+background-color: #595959; 
+-moz-border-radius: 6px;
+-webkit-border-radius: 6px;
+border-radius: 6px;
+border: 1px solid #3b3b3b;
+margin: 5px 0;
+-webkit-tap-highlight-color:rgba(0,0,0,0);
+-webkit-transition: all .4s ease-in-out;
+-moz-transition: all .4s ease-in-out;
+-o-transition: all .4s ease-in-out;
+transition: all .4s ease-in-out;
+}
+.swypehelp a {
+display: inline-block;
+color: #ffffff;
+padding: 10px 20px; width: auto;
+min-width: 90%;
+text-decoration: none; text-shadow: 0px -1px 1px #000000;
+}
+.swypehelp:active {
+background: -webkit-gradient( linear, left top, left bottom, color-stop(0.05, #1f1f1f), color-stop(1, #595959) );
+background: -moz-linear-gradient( center top, #1f1f1f 5%, #595959 100% );
+filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#1f1f1f', endColorstr='#595959');
+background-color: #1f1f1f;
+-webkit-tap-highlight-color:rgba(0,0,0,0);
+}
+.swypehelp h1, .moreclose h1 {
+float: left;
+margin: 0; padding: 0; 
+font-size: 0.95em; font-weight: bold;
+}
+.swypehelp img {
+float: right;
+border: 0;
+}
+.moreclose {
+-moz-box-shadow: inset 0px 1px 0px 0px #ffffff;
+-webkit-box-shadow: inset 0px 1px 0px 0px #ffffff;
+box-shadow: inset 0px 1px 0px 0px #ffffff;
+background: -webkit-gradient( linear, left top, left bottom, color-stop(0.05, #ffffff), color-stop(1, #f6f6f6) );
+background: -moz-linear-gradient( center top, #ffffff 5%, #f6f6f6 100% );
+filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#ffffff', endColorstr='#f6f6f6');
+background-color: #ffffff;
+-moz-border-radius: 6px;
+-webkit-border-radius: 6px;
+border-radius: 6px;
+border: 1px solid #ccc;
+margin: 5px;
+-webkit-tap-highlight-color:rgba(0,0,0,0);
+}
+.moreclose a {
+display: inline-block;
+color: #000000;
+padding: 7px 10px; width: auto;
+text-decoration: none; text-shadow: 0px 1px 1px #ffffff;
+}
+.moreclose:active {
+background: -webkit-gradient( linear, left top, left bottom, color-stop(0.05, #999999), color-stop(1, #dddddd) );
+background: -moz-linear-gradient( center top, #999999 5%, #dddddd 100% );
+filter: progid:DXImageTransform.Microsoft.gradient(startColorstr='#999999, endColorstr='#dddddd);
+background-color: #dddddd;
+position: relative;
+-webkit-tap-highlight-color:rgba(0,0,0,0);
+}
+</style>
+</head>
+<body>
+<div id="container">
+<div id="inside">
+<div class="swypehelp" onclick="toggle('1')" id="1">
+<a href="#1">
+<h1>
+Giới thiệu về Swype
+</h1>
+<img src="icon_down.png" id="img_1" />
+</a>
+</div>
+<div id="ul_1" class="closed">
+<p>
+Swype là phương pháp gõ chữ nhanh chóng Chương trình cho phép bạn gõ một từ bằng cách vẽ qua các chữ. Swype một từ rồi nhấc ngón tay lên.
+</p>
+<img class="screenshot" src="Vietnamese_WhatIsSwype.png" alt="" />
+<p>
+Đặt ngón tay của bạn lên chữ đầu tiên của từ và vẽ đường từ chữ này sang chữ kia, nhấc ngón tay lên sau chữ cuối cùng. Swype sẽ chèn các khoảng trống khi cần thiết.
+</p>
+</div>
+<div class="swypehelp" onclick="toggle('2')" id="2">
+<a href="#2">
+<h1>
+Viết chữ đôi
+</h1>
+<img src="icon_down.png" id="img_2" />
+</a>
+</div>
+<div id="ul_2" class="closed">
+<p>
+Để nhập các chữ đôi, viết nhanh hoặc tạo một vòng lặp lên chữ. Ví dụ, để viết chữ “oo” trong từ “xoong”, viết nhanh lên phím “o”.
+</p>
+<p>
+</p>
+<img class="screenshot" src="Vietnamese_DoubleLetters.png" alt="" />
+<p>
+Nếu muốn, bạn cũng có thể viết chữ đôi bằng cách tạo một vòng lặp lên chữ. Dùng động tác nào quý vị cảm thấy dễ cho mình!
+</p>
+</div>
+<div class="swypehelp" onclick="toggle('3')" id="3">
+<a href="#3">
+<h1>
+Danh Sách Chọn Từ
+</h1>
+<img src="icon_down.png" id="img_3" />
+</a>
+</div>
+<div id="ul_3" class="closed">
+<p>
+Để chấp nhận từ gợi ý từ Danh Sách Chọn Từ, hãy giữ Swyping. Nếu không, cuộn qua danh sách bằng cách kéo ngón tay, và chọn từ mà bạn muốn.
+</p>
+<p>
+Bạn có thể tùy chỉnh cách hoạt động của Danh Sách Chọn Từ khi gõ chữ - chỉ cần vào Chọn Lựa và chọn Đoán từ
+</p>
+</div>
+<div class="swypehelp" onclick="toggle('4')" id="4">
+<a href="#4">
+<h1>
+Viết Hoa Các Từ
+</h1>
+<img src="icon_down.png" id="img_4" />
+</a>
+</div>
+<div id="ul_4" class="closed">
+<p>
+Viết hoa một từ trong khi Swyping bằng cách lướt ngón tay từ chữ đầu tiên lên phía trên khung bàn phím và giữ nguyên, rồi đưa ngón tay xuống chữ cái kế tiếp của từ đó.
+</p>
+<img class="screenshot" src="Vietnamese_Capitalization.png" alt="" />
+<p>
+Thay đổi cách viết một từ sau khi bạn đã gõ xong hoặc khi sửa các văn bản bằng cách gõ từ trong văn bản và sau đó lướt từ phím Swype tới phím Shift trước khi nhấc ngón tay ra. Một Danh Sách Chọn Từ với các tùy chọn viết hoa sẽ hiển thị, cho phép bạn chọn các chữ viết thường, Viết hoa chữ đầu hoặc VIẾT HOA TẤT.
+</p>
+<p>
+Để nhập chế độ Khóa VIẾT HOA, chỉ cần gõ hai lần lên phím Shift.
+</p>
+</div>
+<div class="swypehelp" onclick="toggle('5')" id="5">
+<a href="#5">
+<h1>
+Tự động thêm khoảng trống
+</h1>
+<img src="icon_down.png" id="img_5" />
+</a>
+</div>
+<div id="ul_5" class="closed">
+<p>
+Swype tự động thêm khoảng trống giữa những từ khi bạn Swype từ tiếp theo trong câu. Bạn cũng có thể mở hay tắt luôn chức năng tự động thêmkhoảng trống trong Cài Đặt Swype.
+</p>
+<p>
+Có thể tắt tính năng tự động thêm khoảng trống cho một chữ bằng cách Swyping từ phím Space tới phím Backspace. Một biểu tượng sẽ hiện ra trên nút Space để cho biết chức năng Tự-Động-Thêm-Khoảng-Trống đã được tắt cho chữ kế tiếp. Ví dụ: viết chữ "myspace" bằng cách Swyping chữ "my", Swyping từ phím Space tới phím Backspace, sau đó Swyping chữ "space".
+</p>
+</div>
+<div class="swypehelp" onclick="toggle('6')" id="6">
+<a href="#6">
+<h1>
+Thay đổi một từ
+</h1>
+<img src="icon_down.png" id="img_6" />
+</a>
+</div>
+<div id="ul_6" class="closed">
+<p>
+Thay đổi một từ bằng cách gõ vào từ đó, sau đó chọn từ mà bạn muốn từ Danh Sách Chọn Từ.
+</p>
+<p>
+Nếu bạn chợt thấy một từ sai, bạn có thể sửa bằng cách tô đậm từ đó và nhấn vào phím Swype. Danh Sách Chọn Từ, cho phép bạn chọn từ theo đúng ý muốn, từ đó sẽ tự động thay thế từ đã được tô đậm.
+</p>
+<p>
+Nếu bạn không thấy từ đúng như ý muốn trong Danh Sách Chọn Từ, chỉ cần Swype từ đó lần nữa và từ mới được nhập vào sẽ thay thế từ sai.
+</p>
+</div>
+<div class="swypehelp" onclick="toggle('7')" id="7">
+<a href="#7">
+<h1>
+Nhảy giữ các chữ cái
+</h1>
+<img src="icon_down.png" id="img_7" />
+</a>
+</div>
+<div id="ul_7" class="closed">
+<img class="screenshot" src="Vietnamese_SelectWord.png" alt="" />
+<p>
+Đôi khi tránh các chữ cái khi Swyping đảm bảo cho việc bạn có được từ mà bạn muốn ngay ở lần đầu tiên. Ví dụ, &#147;treo&#148; và &#147;teo&#148; có thể được vẽ giống nhau- nhưng lưu ý, bạn không phải di chuyển từ chữ này sang chữ kia theo một đường thẳng. Tránh chữ &#147;r&#148; khi bạn lướt ngón tay đến chữ &#147;e&#148; đảm bảo rằng từ &#147;teo&#148; là từ đầu tiên trong Danh Sách Chọn Từ.
+</p>
+</div>
+<div class="swypehelp" onclick="toggle('8')" id="8">
+<a href="#8">
+<h1>
+Những Ký Tự Phụ
+</h1>
+<img src="icon_down.png" id="img_8" />
+</a>
+</div>
+<div id="ul_8" class="closed">
+<p>
+Gõ và giữ ngón tay của bạn ở bất kỳ phím nào sẽ hiện lên tất cả các ký tự của phím đó, gồm cả các chữ cái có dấu như "é" và "ñ", các ký hiệu như @ và % và các chữ số.
+</p>
+<p>
+Để viết một ký tự phụ một cách rõ ràng, gõ vào phím Phím ký hiệu (+!=) được đưa vào lớp Các Ký Hiệu Quý vị có thể thấy có hai trang chứa các ký tự phụ. Nếu bạn không thấy ký hiệu nào mình tìm, thì nhấn phím Shift và nó sẽ hiện ra một bộ ký hiệu khác.
+</p>
+<p>
+Xin chú ý rằng TẤT CẢ các ký hiệu đều có-thể-Swype từ bàn phím chính (dù là bạn có thấy hay không). Quý vị có thể Swype bằng cách sử dụng bàn phiếm này, nhưng quý vị chỉ sẽ có những chữ mà nó có ít nhất một số hay ký hiệu.
+</p>
+</div>
+<div class="swypehelp" onclick="toggle('9')" id="9">
+<a href="#9">
+<h1>
+Thêm Chữ Vào Swype
+</h1>
+<img src="icon_down.png" id="img_9" />
+</a>
+</div>
+<div id="ul_9" class="closed">
+<p>
+Thêm Chữ Vào từ điển của Swype rất dễ dàng. Gõ vào các chữ cái của từ, sau đó chọn từ đó từ Danh Sách Chọn Từ. Gõ vào lời nhắc xuất hiện để thêm từ.
+</p>
+<img class="screenshot" src="Vietnamese_TeachWord.png" alt="" />
+<p>
+Để xóa một chữ trong tự điển, tô đậm CHỈ MỘT chữ nào quý vị muốn xóa, rồi gõ vào nút Swype.
+</p>
+</div>
+<div class="swypehelp" onclick="toggle('10')" id="10">
+<a href="#10">
+<h1>
+Mẹo Vặt
+</h1>
+<img src="icon_down.png" id="img_10" />
+</a>
+</div>
+<div id="ul_10" class="closed">
+<div class="moreclose" onclick="toggle('10a')" id="10a">
+<a href="#10a">
+<h1>
+Chữ Một-Chữ-Cái
+</h1>
+</a>
+</div>
+<div id="ul_10a" class="closed">
+<p class="tips">
+Swype chữ có một chữ cái bằng cách lướt từ chữ cái tới phím Space.
+</p>
+</div>
+<div class="moreclose" onclick="toggle('10b')" id="10b">
+<a href="#10b">
+<h1>
+Dấu Chấm Câu
+</h1>
+</a>
+</div>
+<div id="ul_10b" class="closed">
+<p class="tips">
+Swype từ dấu phẩy, dấu chấm hoặc các dấu câu khác tới phím Space thay vì gõ dấu chấm câu rồi gõ phím Space. Điều này sẽ nhanh hơn và dễ dàng hơn.
+</p>
+<p class="tips">
+Vài từ có dấu chấm câu đã có trong từ điển Swype, điều này sẽ giúp nhập chúng dễ hơn.
+</p>
+</div>
+<div class="moreclose" onclick="toggle('10c')" id="10c">
+<a href="#10c">
+<h1>
+Nút Swype
+</h1>
+</a>
+</div>
+<div id="ul_10c" class="closed">
+<p class="tips">
+Phím Swype là phím có biểu tượng Swype. Bấm và giữ phím Swype để truy cập mục Cài Đặt Swype.
+</p>
+</div>
+<div class="moreclose" onclick="toggle('10d')" id="10d">
+<a href="#10d">
+<h1>
+Trợ Giúp Thêm Khi Sử Dụng Swype
+</h1>
+</a>
+</div>
+<div id="ul_10d" class="closed">
+<p class="tips">
+Để được trợ giúp thêm khi sử dụng Swype, xem Hướng Dẫn Sử Dụng Swype và Video và Mẹo Vặt Swype tại <a href="http://www.swype.com">www.swype.com</a>, hoặc kiểm tra Diễn Đàn Swype trực tuyến tại <a href="http://forum.swype.com">forum.swype.com</a>.
+</p>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html></~A>
+<~B>
+<html>
+<head>
+<meta content='True' name='HandheldFriendly' />
+<meta content='width=device-width; initial-scale=1.0; maximum-scale=1.0; user-scalable=0;' name='viewport' />
+<meta name='viewport' content='width=device-width' />
+
+<style type="text/css">
+* { margin: 0; }
+html, body { font-family: Droid Sans, sans-serif; }
+body {
+text-align: center;
+background: #000; 
+}
+.wrapper {
+position: relative;
+width: 100%;
+margin: 0 auto;
+}
+.header {
+min-height: 20px;
+padding: 12px; margin: 0 0 10px 0;
+background: #424542;
+border-bottom: 1px solid #777;
+}
+.content {
+margin: 0 auto;
+text-align: left;
+width: 100%; max-width: 590px;
+}
+h3 {
+color: #fff;
+text-align: left;
+valign: center;
+font-weight: 400;
+margin: 0 0 0 45px;
+text-shadow: 0 -1px 1px #000;
+}
+p {
+padding: 0 15px;
+color: #fff;
+font: 0.95em Droid Sans, sans-serif;
+}
+b { color: #00adee; font-style: italic; }
+.info {
+float: left; width: 35px;
+margin: -3px 0 0 0;
+}
+.image {
+text-align: center;
+width: 100%;
+padding: 20px 0;
+}
+img {
+max-width: 480px;
+width: 70%;
+}
+td.space { padding: 5px; }
+.footer {
+height: auto;
+background: #000;
+background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#888888), to(#000000));
+background: -moz-linear-gradient(0% 90% 90deg, #888888, #000000);
+}
+.btncontainer {
+text-align: center;
+width: 100%;
+padding: 10px;
+height: auto;
+clear: both;
+}
+.column {
+font-size: 0.8em;
+color: #000;
+text-decoration: none;
+width: 50%; height: 100%;
+padding: 7px;
+border: 1px solid #dddddd;
+text-align: center;
+-moz-border-radius: 5px;
+-webkit-border-radius: 5px;
+-o-border-radius: 5px;
+border-radius: 5px;
+background: #ffffff;
+background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#efefef), to(#bcbcbc));
+background: -moz-linear-gradient(0% 90% 90deg, #efefef, #bcbcbc);
+-webkit-tap-highlight-color:rgba(0,0,0,0)
+}
+.column:hover, .column:active {
+background: #ccc;
+background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#bcbcbc), to(#efefef));
+background: -moz-linear-gradient(0% 90% 90deg, #bcbcbc, #efefef);
+-webkit-tap-highlight-color:rgba(0,0,0,0)
+}
+</style>
+</head>
+<body>
+<div class="wrapper">
+<div class="header">
+<img src="SwypeLogo.png" class="info" />
+<h3>
+Chào mừng quý vị đến với Swype!
+</h3>
+</div>
+<div class="content">
+<p>
+Swype các từ bằng cách vẽ một đường qua các chữ cái thay vì gõ từng phím một
+</p>
+<div class="image">
+<img src="Vietnamese_WhatIsSwype.png" alt="" />
+<br />
+<br />
+<b>
+trước
+</b>
+</div>
+</div>
+</div>
+<div class="footer">
+<table class="btncontainer" cellpadding="0" cellspacing="0">
+<tr>
+<td class="column" onclick="window.SwypeHost.showHelp()">
+Học thêm
+</td>
+<td class="space">
+&nbsp;
+</td>
+<td class="column" onclick="window.SwypeHost.cancel()">
+Bãi bỏ
+</td>
+</tr>
+</table>
+</div>
+</body>
+</html></~B>
+<~B1>XEM VIDEO</~B1>
+<~B2>VIDEO</~B2>
+<~B3>Để có các Mẹo Vặt và Trợ Giúp — nhấn và giữ nút Swype đang chớp</~B3>
+<~B4>Để có các Mẹo Vặt và Trợ Giúp — nhấn và giữ nút Swype</~B4>
+<~U>
+<html>
+<head>
+<meta content='True' name='HandheldFriendly' />
+<meta content='width=device-width; initial-scale=1.0; maximum-scale=1.0; user-scalable=0;' name='viewport' />
+<meta name='viewport' content='width=device-width' />
+
+</head>
+<body bgcolor="#000000">
+<table align="center" bgcolor="#000000" cellspacing="1" cellpadding="5">
+<tr>
+<td align="center">
+<font color="#dddddd" face="arial">
+<h3>
+<b>
+Nút Swype
+</b>
+</h3>
+</font>
+<hr />
+</td>
+</tr>
+<table align="center" bgcolor="#000000" cellspacing="1" cellpadding="5">
+<tr>
+<td rowspan="2" align="left">
+<img src="SwKey-New.png" width="40" />
+</td>
+</tr>
+<tr>
+<td align="left" valign="top">
+<font color="#ffffff" face="arial">
+</font>
+<p>
+<b>
+Quý vị vừa nhấn nút Swype nhưng chúng tôi không biết quý vị đang định làm gì.
+</b>
+</p>
+<p>
+Gõ-Giữ sẽ cho quý vị Mẹo Vặt. Cái này sẽ mang đến Mẹo Vặt hữu dụng hoặc Trợ Giúp về Swype.
+</p>
+</td>
+</tr>
+</table>
+</table>
+</body>
+</html></~U>
+<~I>
+<html>
+<head>
+<meta content='True' name='HandheldFriendly' />
+<meta content='width=device-width; initial-scale=1.0; maximum-scale=1.0; user-scalable=0;' name='viewport' />
+<meta name='viewport' content='width=device-width' />
+
+</head>
+<body bgcolor="#000000">
+<table align="center" border="0" bgcolor="#000000" cellspacing="1" cellpadding="3">
+<tr>
+<th colspan="3" scope="col">
+<font face="arial" color="#FFFF66">
+<b>
+Đi Nhanh Hơn!
+</b>
+</font>
+<font color="#FFFFFF">
+<hr />
+</font>
+</th>
+</tr>
+<tr>
+<td colspan="3" align="center" valign="middle">
+<img src="SwypeFastSloppy.png" height="99" width="148" alt="Sloppy Entry" />
+</td>
+</tr>
+<tr>
+<td colspan="3" align="center" valign="middle">
+<font face="arial" color="#FFFFCC">
+<b>
+Quý vị không cần chính xác lắm... thử đi nhanh hơn.
+</b>
+</font>
+</td>
+</tr>
+<tr>
+<td style="vertical-align:middle" align="center">
+<form method="LINK" action="*HTRI">
+<input type="submit" value="Xem thêm?" />
+</form>
+</td>
+</tr>
+</table>
+</body>
+</html></~I>
+<~F>
+Từ gợi ý được chọn tự động - bạn chỉ cần nhập từ tiếp theo
+</~F>
+<~K>
+<html>
+<head>
+<meta content='True' name='HandheldFriendly' />
+<meta content='width=device-width; initial-scale=1.0; maximum-scale=1.0; user-scalable=0;' name='viewport' />
+<meta name='viewport' content='width=device-width' />
+
+</head>
+<body bgcolor="#000000">
+<table align="center" border="0" cellspacing="1" bgcolor="#000000" cellpadding="3">
+<tr>
+<td colspan="2" align="center">
+<font color="#FFFF66" face="arial">
+<b>
+Những Ký Tự Phụ
+</b>
+</font>
+<font color="#FFFFFF">
+<hr />
+</font>
+</td>
+</tr>
+<tr>
+<td align="middle">
+<font face="arial" color="#FFFFCC">
+<b>
+Gõ và giữ ngón tay của bạn ở bất kỳ phím nào sẽ hiện lên tất cả các ký tự của phím đó, gồm cả các chữ cái có dấu như "é" và "ñ", các ký hiệu như @ và % và các chữ số.
+</b>
+</font>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+<font face="arial" color="#FFFFCC">
+<b>
+Để viết một ký tự phụ một cách rõ ràng, gõ vào phím Phím ký hiệu (+!=) được đưa vào lớp Các Ký Hiệu Quý vị có thể thấy có hai trang chứa các ký tự phụ. Nếu bạn không thấy ký hiệu nào mình tìm, thì nhấn phím Shift và nó sẽ hiện ra một bộ ký hiệu khác.
+</b>
+</font>
+</td>
+</tr>
+<tr>
+<td style="vertical-align:middle" align="center" colspan="2">
+<form method="LINK" action="*HWCH">
+<input type="submit" value="Xem thêm?" />
+</form>
+</td>
+</tr>
+</table>
+</body>
+</html></~K>
+<~G>
+<html>
+<head>
+<meta content='True' name='HandheldFriendly' />
+<meta content='width=device-width; initial-scale=1.0; maximum-scale=1.0; user-scalable=0;' name='viewport' />
+<meta name='viewport' content='width=device-width' />
+
+</head>
+<body bgcolor="#000000">
+<table align="center" border="0" bgcolor="#000000" cellspacing="1" cellpadding="3">
+<tr>
+<td align="center">
+<font face="arial" color="#FFFF66">
+<b>
+</b>
+</font>
+<font color="#FFFFFF">
+<hr />
+</font>
+</td>
+</tr>
+<tr>
+<td align="center">
+<font face="arial" color="#FFFFCC">
+<b>
+Để dạy Swype một chữ mới, chỉ cần gõ lên từng-chữ-một, theo sau là khoảng trống.
+</b>
+</font>
+</td>
+</tr>
+<tr>
+<td style="vertical-align:middle" align="center" colspan="2">
+<form method="LINK" action="*HADW">
+<input type="submit" value="Xem thêm?" />
+</form>
+</td>
+</tr>
+</table>
+</body>
+</html></~G>
+<~C>
+Swype tự động chèn các khoảng trống khi cần thiết - bạn chỉ việc tiếp tục viết!
+</~C>
+<~H>
+Thử Swyping từ các dấu câu phổ biến như “.” “?” và “!” tới phím cách.
+</~H>
+<~E>
+Để viết hoa, trượt chữ cái lên phía trên của bàn phím, sau đó tiếp tục viết từ.
+</~E>
+<~D>
+Để nhập các chữ đôi, viết nhanh hoặc tạo một vòng lặp lên chữ.
+</~D>
+<~J>
+<html>
+<head>
+<meta content='True' name='HandheldFriendly' />
+<meta content='width=device-width; initial-scale=1.0; maximum-scale=1.0; user-scalable=0;' name='viewport' />
+<meta name='viewport' content='width=device-width' />
+
+</head>
+<body bgcolor="#000000">
+<table align="center" border="0" cellspacing="1" bgcolor="#000000" cellpadding="3">
+<tr>
+<td style="vertical-align:middle" align="center">
+<font color="#FFFF66" face="arial">
+<b>
+Đường Nét Swype Khó Hơn
+</b>
+</font>
+<font color="#FFFFFF">
+<hr />
+</font>
+</td>
+</tr>
+<tr>
+<td style="vertical-align:middle" align="center">
+<img src="SwypePut.png" width="145" height="48" alt="Image shows Swyping the word 'put.'" />
+</td>
+</tr>
+<tr>
+<td style="vertical-align:middle" align="center">
+<font face="arial" color="#FFFFCC">
+<b>
+Để cải tiến sự chính xác, quý vị có thể vòng ngón tay đi vòng qua những chữ không muốn như trong chữ 'put' trên đây.
+</b>
+</font>
+</td>
+</tr>
+<tr>
+<td style="vertical-align:middle" align="center">
+<form method="LINK" action="*HTRI">
+<input type="submit" value="Xem thêm?" />
+</form>
+</td>
+</tr>
+</table>
+</body>
+</html></~J>
+<~L>
+<html>
+<head>
+<meta content='True' name='HandheldFriendly' />
+<meta content='width=device-width; initial-scale=1.0; maximum-scale=1.0; user-scalable=0;' name='viewport' />
+<meta name='viewport' content='width=device-width' />
+
+</head>
+<body bgcolor="#000000">
+<table align="center" border="0" cellspacing="1" bgcolor="#000000" cellpadding="3">
+<tr>
+<td align="center" style="vertical-align:middle">
+<font color="#FFFF66" face="arial">
+<b>
+Rất tiếc!
+</b>
+</font>
+<font color="#FFFFFF">
+<hr />
+</font>
+</td>
+</tr>
+<tr>
+<td style="vertical-align:middle" align="center">
+<font face="arial" color="#FFFFCC">
+<b>
+Để chỉnh một chữ một-chữ-cái, xóa chữ đó rồi viết lại.
+</b>
+</font>
+</td>
+</tr>
+<tr>
+<td style="vertical-align:middle" align="center">
+</td>
+</tr>
+</table>
+</body>
+</html></~L>
+<~M>
+<html>
+<head>
+<meta content='True' name='HandheldFriendly' />
+<meta content='width=device-width; initial-scale=1.0; maximum-scale=1.0; user-scalable=0;' name='viewport' />
+<meta name='viewport' content='width=device-width' />
+
+</head>
+<body bgcolor="#000000">
+<table align="center" border="0" cellspacing="1" bgcolor="#000000" cellpadding="2">
+<tr>
+<td style="vertical-align:middle" align="center">
+<font face="arial" color="#FFFFCC">
+<b>
+Không còn chọn lựa nào khác cho chữ này.
+</b>
+</font>
+</td>
+</tr>
+<tr>
+<td style="vertical-align:middle" align="center">
+</td>
+</tr>
+</table>
+</body>
+</html></~M>
+<~N>
+Trường mật khẩu: Swype sẽ không lưu các từ vào từ điển hoặc đưa ra các lựa chọn từ.
+</~N>
+<~O>
+<html>
+<head>
+<meta content='True' name='HandheldFriendly' />
+<meta content='width=device-width; initial-scale=1.0; maximum-scale=1.0; user-scalable=0;' name='viewport' />
+<meta name='viewport' content='width=device-width' />
+
+</head>
+<body bgcolor="#000000">
+<table align="center" border="0" cellspacing="1" bgcolor="#000000" cellpadding="3">
+<tr>
+<td colspan="2" align="center">
+<font color="#FFFF66" face="arial">
+<b>
+Không có Cửa Sổ Chọn Chữ cho Mật Khẩu
+</b>
+</font>
+<font color="#FFFFFF">
+<hr />
+</font>
+</td>
+</tr>
+<tr>
+<td style="vertical-align:middle" align="center">
+<font face="arial" color="#FFFFCC">
+<b>
+Vì an ninh của quý vị, khung Chọn Chữ không thể hiện ra trong khi quý vị đang gõ vào khung mật mã.
+</b>
+</font>
+</td>
+</tr>
+<tr>
+<td style="vertical-align:middle" align="center">
+<form method="LINK" action="*HALT">
+<input type="submit" value="Xem thêm?" />
+</form>
+</td>
+</tr>
+</table>
+</body>
+</html></~O>
+<~P>
+<html>
+<head>
+<meta content='True' name='HandheldFriendly' />
+<meta content='width=device-width; initial-scale=1.0; maximum-scale=1.0; user-scalable=0;' name='viewport' />
+<meta name='viewport' content='width=device-width' />
+
+</head>
+<body bgcolor="#000000">
+<table align="center" bgcolor="#000000" cellspacing="1" cellpadding="5">
+<tr>
+<td align="center">
+<font color="#dddddd" face="arial">
+<h3>
+<b>
+Nút Swype
+</b>
+</h3>
+</font>
+<hr />
+</td>
+</tr>
+<table align="center" bgcolor="#000000" cellspacing="1" cellpadding="5">
+<tr>
+<td rowspan="2" align="left">
+<img src="SwKey-New.png" width="40" />
+</td>
+</tr>
+<tr>
+<td align="left" valign="top">
+<font color="#ffffff" face="arial">
+</font>
+<p>
+<b>
+Quý vị vừa nhấn nút Swype nhưng chúng tôi không biết quý vị đang định làm gì.
+</b>
+</p>
+<p>
+Gõ-Giữ sẽ cho quý vị Mẹo Vặt. Cái này sẽ mang đến Mẹo Vặt hữu dụng hoặc Trợ Giúp về Swype.
+</p>
+</td>
+</tr>
+</table>
+</table>
+</body>
+</html></~P>
+<~Q>Thời hạn sử dụng Swype đã hết.</~Q>
+<~R>Có vấn đề trong khi mở database của Swype. Nó có thể bị hư hoặc lầm công thức.</~R>
+<~S>Dịch ra tiếng Trung Quốc đạt “<^^>” giới hạn ký tự</~S>
+<~T>
+<html>
+<head>
+<meta content='True' name='HandheldFriendly' />
+<meta content='width=device-width; initial-scale=1.0; maximum-scale=1.0; user-scalable=0;' name='viewport' />
+<meta name='viewport' content='width=device-width' />
+
+</head>
+<body bgcolor="#000000">
+<table align="center" border="0" cellspacing="1" bgcolor="#000000" cellpadding="3">
+<tr>
+<td style="vertical-align:middle" align="center">
+<font color="#FFFF66" face="arial">
+<b>
+Thêm Vào Tự Điển
+</b>
+</font>
+<font color="#FFFFFF">
+<hr />
+</font>
+</td>
+</tr>
+<tr>
+<td style="vertical-align:middle" align="center">
+<font face="arial" color="#FFFFCC">
+<b>
+Chữ sau đây đã được thêm vào tự điển của quý vị:
+</b>
+</font>
+</td>
+</tr>
+<tr>
+<td style="vertical-align:middle" align="center">
+<font face="arial" color="#FFFFCC">
+</font>
+<p>
+<ul style="list-style-type:none">
+<b>
+<i>
+"<^^>"
+</i>
+</b>
+</ul>
+</p>
+</td>
+</tr>
+<tr>
+<td style="vertical-align:middle" align="center">
+</td>
+</tr>
+<tr>
+<td style="vertical-align:middle" align="center">
+<form method="LINK" action="*HADW">
+<input type="submit" value="Xem thêm?" />
+</form>
+</td>
+</tr>
+</table>
+</body>
+</html></~T>
+<~V>
+<html>
+<head>
+<meta content='True' name='HandheldFriendly' />
+<meta content='width=device-width; initial-scale=1.0; maximum-scale=1.0; user-scalable=0;' name='viewport' />
+<meta name='viewport' content='width=device-width' />
+
+</head>
+<body bgcolor="#000000">
+<table align="center" border="0" cellspacing="1" bgcolor="#000000" cellpadding="3">
+<tr>
+<td style="vertical-align:middle" align="center">
+<font color="#FFFF66" face="arial">
+<b>
+Không thể Thêm
+</b>
+</font>
+<font color="#FFFFFF">
+<hr />
+</font>
+</td>
+</tr>
+<tr>
+<td style="vertical-align:middle" align="center">
+<font face="arial" color="#FFFFCC">
+<b>
+Chữ “<^^>” không thể thêm vào tự điển Swype bởi vì “<^^>” không phải là một ký tự hợp lệ cho một tự điển chứa các chữ.
+</b>
+</font>
+</td>
+</tr>
+<tr>
+<td style="vertical-align:middle" align="center">
+<form method="LINK" action="*HADW">
+<input type="submit" value="Xem thêm?" />
+</form>
+</td>
+</tr>
+</table>
+</body>
+</html></~V>
+<~W>
+<html>
+<head>
+<meta content='True' name='HandheldFriendly' />
+<meta content='width=device-width; initial-scale=1.0; maximum-scale=1.0; user-scalable=0;' name='viewport' />
+<meta name='viewport' content='width=device-width' />
+
+</head>
+<body bgcolor="#000000">
+<table align="center" border="0" cellspacing="1" bgcolor="#000000" cellpadding="3">
+<tr>
+<td style="vertical-align:middle" align="center">
+<font color="#FFFF66" face="arial">
+<b>
+Chữ 'Dấu'
+</b>
+</font>
+<font color="#FFFFFF">
+<hr />
+</font>
+</td>
+</tr>
+<tr>
+<td style="vertical-align:middle" align="center">
+<font face="arial" color="#FFFFCC">
+<b>
+Chữ quý vị vừa mới cho vào (“<^^>”) được "dấu" bởi chữ “<^^>” mà trước đây đã thêm vào tự điển Swype của quý vị. Nếu quý vị muốn xóa chữ “<^^>” từ tự điển của quý vị, xin ghi vào trong một khung chữ nào đó rồi tô đậm nó, rồi khởi động  nút Swype
+</b>
+</font>
+.
+</td>
+</tr>
+<tr>
+<td style="vertical-align:middle" align="center">
+<form method="LINK" action="*HCHW">
+<input type="submit" value="Xem thêm?" />
+</form>
+</td>
+</tr>
+</table>
+</body>
+</html></~W>
+<~X>
+<html>
+<head>
+<meta content='True' name='HandheldFriendly' />
+<meta content='width=device-width; initial-scale=1.0; maximum-scale=1.0; user-scalable=0;' name='viewport' />
+<meta name='viewport' content='width=device-width' />
+
+</head>
+<body bgcolor="#000000">
+<table align="center" border="0" cellspacing="1" bgcolor="#000000" cellpadding="3">
+<tr>
+<td colspan="2" align="center">
+<font color="#FFFF66" face="arial">
+<b>
+Dấu Cuối Câu
+</b>
+</font>
+<font color="#FFFFFF">
+<hr />
+</font>
+</td>
+</tr>
+<tr>
+<td style="vertical-align:middle" align="center">
+<font face="arial" color="#FFFFCC">
+<b>
+Để viết dấu '?', bắt đầu ở '?' rồi lướt lên trên bàn phím rồi trở xuống nút space. Cũng làm như vậy cho '!'.
+</b>
+</font>
+</td>
+<td style="vertical-align:middle" align="center">
+<img src="SwypeQuestionMark.png" width="80" height="160" alt="Shows Swyping the question mark." />
+</td>
+</tr>
+<tr>
+<td style="vertical-align:middle" align="center" colspan="2">
+<form method="LINK" action="*HTRI">
+<input type="submit" value="Xem thêm?" />
+</form>
+</td>
+</tr>
+</table>
+</body>
+</html></~X>
+<~Z>
+<html>
+<head>
+<meta content='True' name='HandheldFriendly' />
+<meta content='width=device-width; initial-scale=1.0; maximum-scale=1.0; user-scalable=0;' name='viewport' />
+<meta name='viewport' content='width=device-width' />
+
+</head>
+<body bgcolor="#000000">
+<table align="center" border="0" cellspacing="1" bgcolor="#000000" cellpadding="3">
+<tr>
+<td colspan="2" align="center">
+<font color="#FFFF66" face="arial">
+<b>
+Dấu Bên Trong
+</b>
+</font>
+<font color="#FFFFFF">
+<hr />
+</font>
+</td>
+</tr>
+<tr>
+<td style="vertical-align:middle" align="center">
+<font face="arial" color="#FFFFCC">
+<b>
+Dành cho những chữ có dấu lược, Swype lên nút Dấu Lược, cũng như nút  '.'
+</b>
+</font>
+</td>
+</tr>
+<tr>
+<td style="vertical-align:middle" align="center">
+<form method="LINK" action="*HALT">
+<input type="submit" value="Xem thêm?" />
+</form>
+</td>
+</tr>
+</table>
+</body>
+</html></~Z>
+<~s>
+<html>
+<head>
+<meta content='True' name='HandheldFriendly' />
+<meta content='width=device-width; initial-scale=1.0; maximum-scale=1.0; user-scalable=0;' name='viewport' />
+<meta name='viewport' content='width=device-width' />
+
+</head>
+<body bgcolor="#000000">
+<table align="center" bgcolor="#000000" border="0" cellspacing="1" cellpadding="3">
+<tr>
+<td colspan="2" align="center">
+<font color="#FFFF66" face="arial">
+<b>
+Ôi trời!
+</b>
+</font>
+<font color="FFFCCC">
+<hr />
+</font>
+</td>
+</tr>
+<tr>
+<td style="vertical-align:middle" align="center">
+<b>
+<font color="#ffffff">
+Từ điển “<^^>” của bạn cần được cập nhật.
+</font>
+</b>
+<br />
+</td>
+</tr>
+<tr>
+<td style="vertical-align:middle" align="center" colspan="2">
+<form method="LINK" action="*LNOVI">
+<input type="submit" value="Khởi chạy Cửa hàng Ovi" />
+</form>
+<font color="#FFFFFF">
+<hr />
+</font>
+</td>
+</tr>
+</table>
+</body>
+</html></~s>
+<~$>
+<html>
+<head>
+<meta content='True' name='HandheldFriendly' />
+<meta content='width=device-width; initial-scale=1.0; maximum-scale=1.0; user-scalable=0;' name='viewport' />
+<meta name='viewport' content='width=device-width' />
+
+<script type="text/javascript">
+function showToast(text) {
+window.SwypeHost.showToast(text)
+}
+function cancel() {
+window.SwypeHost.cancel()
+}
+</script>
+<style type="text/css">
+* { margin: 0; }
+html, body { font-family: Droid Sans, sans-serif; }
+body {
+text-align: center;
+background: #000;
+}
+.wrapper {
+position: relative;
+width: 100%;
+margin: 0 auto;
+}
+.header {
+min-height: 20px;
+padding: 12px; margin: 0 0 10px 0;
+background: #424542;
+}
+.content {
+margin: 0 auto;
+text-align: left;
+width: 100%;
+}
+h3 {
+color: #fff;
+text-align: left;
+valign: center;
+margin: -2px 0 0 45px;
+text-shadow: 0 -1px 1px #000;
+}
+p {
+padding: 0 10px 0.9em; margin: 0 0 -3px 0;
+color: #fff;
+font: 0.9em Droid Sans, sans-serif;
+}
+.logo {
+width: 21px;
+position: relative;
+top: 0px;
+}
+.info {
+float: left; width: 28px;
+margin: -3px 0 0 0;
+}
+td.space { padding: 5px; }
+.footer {
+position: relative;
+width: 100%;
+margin: 0 auto;
+}
+.footer { height: auto; }
+.btncontainer {
+text-align: center;
+width: 100%;
+padding: 10px;
+height: auto;
+clear: both;
+}
+.column {
+font-size: 0.8em;
+color: #000;
+text-decoration: none;
+width: 50%; height: 100%;
+padding: 7px;
+border: 1px solid #dddddd;
+text-align: center;
+-moz-border-radius: 5px;
+-webkit-border-radius: 5px;
+-o-border-radius: 5px;
+border-radius: 5px;
+background: #ffffff;
+background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#efefef), to(#bcbcbc));
+background: -moz-linear-gradient(0% 90% 90deg, #efefef, #bcbcbc);
+-webkit-tap-highlight-color:rgba(0,0,0,0)
+}
+.column:hover, .column:active {
+background: #ccc;
+background: -webkit-gradient(linear, 0% 0%, 0% 100%, from(#bcbcbc), to(#efefef));
+background: -moz-linear-gradient(0% 90% 90deg, #bcbcbc, #efefef);
+-webkit-tap-highlight-color:rgba(0,0,0,0)
+}
+</style>
+</head>
+<body>
+<div class="wrapper">
+<div class="header">
+<img src="InfoIcon.png" class="info" />
+<h3>
+Cử chỉ Swype
+</h3>
+</div>
+<div class="content">
+<p>
+Để chọn tất cả, Swype từ Phím Swype <img src="SwLogo.png" class="logo"> sang "a"
+</p>
+<p>
+Để sao chép, Swype từ Phím Swype <img src="SwLogo.png" class="logo"> sang "c"
+</p>
+<p>
+Để cắt, Swype từ Phím Swype <img src="SwLogo.png" class="logo"> sang "x"
+</p>
+<p>
+Để dán, Swype từ Phím Swype <img src="SwLogo.png" class="logo"> sang "v"
+</p>
+</div>
+</div>
+<div class="footer">
+<table class="btncontainer" cellpadding="0" cellspacing="0">
+<tr>
+<td class="column" onclick="window.SwypeHost.doNotShow('Tag')">
+Đừng hiện ra nữa
+</td>
+<td class="space">
+&nbsp;
+</td>
+<td class="column" onclick="window.SwypeHost.cancel()">
+Bãi bỏ
+</td>
+</tr>
+</table>
+</div>
+</body>
+</html></~$>
+<~@>Xác Nhận Xóa Chữ</~@>
+<~#>Quý vị có muốn xóa chữ “<^^>” từ tự điển của Swype?</~#>
+<~!>
+Thoát</~!>
+<~%>
+Chèn</~%>
+<~&>
+Xóa</~&>
+<~+>Khóa Di
+Chuyển</~+>
+<~,>
+Ngưng</~,>
+<~->Tạm
+dừng</~->
+<~.>In Màn
+Ảnh</~.>
+<~/>Bãi bỏ</~/>
+<~~>Khung Chọn Chữ</~~>
+<~X~>Khung Chọn Chữ hiển thị</~X~>
+<~0>Không Bao Giờ</~0>
+<~X0>Luôn Luôn</~X0>
+<~^>Tốc Độ & Chính Xác</~^>
+<~X^>Tốc độ đáp ứng của Swype</~X^>
+<~1>Tốc Độ</~1>
+<~X1>Độ chính xác</~X1>
+<~2>Đừng hiện ra nữa</~2>
+<~3>Số</~3>
+<~4>Edit</~4>
+<~4a>Sửa</~4a>
+<~5>Sửa</~5>
+<~6>Làm như vầy sẽ ngưng nhu liệu lắp ráp. Quý vị có chắc không?</~6>
+<~7>Chữ EULA</~7>
+<~8>Tôi đồng ý</~8>
+<~9>Kế Tiếp</~9>
+<~X9>Trở Lại</~X9>
+<~:>Tab</~:>
+<~;>Shift</~;>
+<~<>C.hoa</~<>
+<~=>Khoảng Trống</~=>
+<~>>Ctrl</~>>
+<~?>OPT</~?>
+<~[>Hoạt Động</~[>
+<~]>Chỉ Dẫn</~]>
+<~X]>Học Swype với những bước nhanh</~X]>
+<~a>Đang vận hành …</~a>
+<~b>Gõ-Swype</~b>
+<~c>Tiêu chuẩn</~c>
+<~d>Tap-Nhiều-Lần</~d>
+<~e>Không được phép lắp ráp Swype!</~e>
+<~f>Bản Định Giá - Hết Hạn “<^^>” ngày sau khi sử dụng!</~f>
+<~g>Để được trợ giúp thêm, hãy truy cập <a href="http://www.swype.com">www.swype.com</a> để xem mẹo và video.</~g>
+<~h>Thời hạn dùng thử đã kết thúc. Xin nâng cấp Swype của quý vị.</~h>
+<~i>Swype không thể viết hồ sơ sau đây: “<^^>”</~i>
+<~j>Swype không thể đọc hồ sơ sau đây: “<^^>”</~j>
+<~k>Swype đang đóng lại.</~k>
+<~l>Không thể khởi động Swype!</~l>
+<~m>Swype</~m>
+<~n>Chọn Lựa</~n>
+<~o>Về sản phẩm</~o>
+<~Xo>Phiên bản</~Xo>
+<~p>Trợ Giúp</~p>
+<~q>T.động chọn chữ sau đó</~q>
+<~Xq>Hết thời gian chờ, trước khi tự động chọn chữ thứ nhất</~Xq>
+<~Xr>3 giây</~Xr>
+<~Xs>20 giây</~Xs>
+<~Ys>giây</~Ys>
+<~r>Swype(TM)</~r>
+<~t>Hiển thị toàn bộ nét vẽ</~t>
+<~Xt>Có hiển thị toàn bộ nét vẽ Swype không</~Xt>
+<~u>Ngắn hơn</~u>
+<~Xu>Dài hơn</~Xu>
+<~v>Default</~v>
+<~w>Tự thêm khoảng trống</~w>
+<~Xw>Tự động thêm khoảng trống giữa các chữ</~Xw>
+<~Yw>Tự động viết hoa</~Yw>
+<~Zw>Tự động viết hoa chữ đầu câu</~Zw>
+<~x>Đoán chữ</~x>
+<~Xx>Đoán chữ khi gõ chữ trong Swype</~Xx>
+<~y></~y>
+<~z>Cho thấy các Ký Tự Màu Xanh Dương</~z>
+<~{>Mở ra chức năng Chà Xát</~{>
+<~|>Hồi đáp bằng âm thanh</~|>
+<~X|>Mở âm thanh trong Swype</~X|>
+<~}>Thống Kê Nét Vẽ</~}>
+<~_>
+Password field: Swype will not save words to the dictionary or offer word choices.
+</~_>
+<~AA>Sắp Xếp</~AA>
+<~AB>Trợ giúp về Swype</~AB>
+<~XB>Bản Chỉ Dẫn Cho Người Dùng Swype</~XB>
+<~AC>Ngôn Ngữ</~AC>
+<~AD>Trợ Giúp Ngôn Ngữ</~AD>
+<~AE>Ngôn Ngữ Swype</~AE>
+<~AF>Về sản phẩm Swype</~AF>
+<~AG>Các Tham Khảo</~AG>
+<~AH>Thêm Mẹo Vặt</~AH>
+<~AI>Trợ Giúp Thêm</~AI>
+<~AJ>Bật c.năng báo mẹo</~AJ>
+<~XJ>Bật lên đèn chớp báo có trợ giúp nhanh</~XJ>
+<~BA>ABC</~BA>
+<~BB>123</~BB>
+<~ZA>SYM</~ZA>
+<~ZC>Làm-
+Ngược</~ZC>
+<~ZD>
+Làm-Lại</~ZD>
+<~ZE>Trang
+Lên</~ZE>
+<~ZF>Trang
+Xuống</~ZF>
+<~ZG>
+Cắt</~ZG>
+<~ZH>
+Dán</~ZH>
+<~ZI>
+Sao</~ZI>
+<~ZJ>
+Đầu</~ZJ>
+<~ZK>
+Cuối</~ZK>
+<~ZL>Chọn
+Chữ</~ZL>
+<~ZM>Bước
+Cursor</~ZM>
+<~ZN>Chọn
+Tất Cả</~ZN>
+<~BD>Khoảng Ngược</~BD>
+<~BE>Tab</~BE>
+<~BF>Enter</~BF>
+<~BG>Shift</~BG>
+<~BH>Ctrl-</~BH>
+<~BI>Alt</~BI>
+<~BJ>Ngưng</~BJ>
+<~BK>CapsLock</~BK>
+<~BL>Thoát</~BL>
+<~BM>Khoảng Trống</~BM>
+<~BN>Trang Lên</~BN>
+<~BO>Trang Xuống</~BO>
+<~BP>Cuối</~BP>
+<~BQ>Đầu</~BQ>
+<~BR>Trái</~BR>
+<~BS>Lên</~BS>
+<~BT>Phải</~BT>
+<~BU>Xuống</~BU>
+<~BW>In Màn Ảnh</~BW>
+<~BX>Chèn</~BX>
+<~BY>Xóa</~BY>
+<~BZ>Liệt Kê</~BZ>
+<~CA>F1</~CA>
+<~CB>F2</~CB>
+<~CC>F3</~CC>
+<~CD>F4</~CD>
+<~CE>F5</~CE>
+<~CF>F6</~CF>
+<~CG>F7</~CG>
+<~CH>F8</~CH>
+<~CI>F9</~CI>
+<~CJ>F10</~CJ>
+<~CK>F11</~CK>
+<~CL>F12</~CL>
+<~CM>Khóa Di Chuyển</~CM>
+<~CN>Chọn Tất Cả</~CN>
+<~CO>Đầu Trang</~CO>
+<~CP>Cuối Trang</~CP>
+<~CQ>Đầu Bài</~CQ>
+<~CR>Cuối Bài</~CR>
+<~CS>Chữ Bên Trái</~CS>
+<~CT>Đoạn Trên</~CT>
+<~CU>Chữ Bên Phải</~CU>
+<~CV>Đoạn Dưới</~CV>
+<~CW>Trang Kế</~CW>
+<~CY>Ký Hiệu</~CY>
+<~CZ>Swype</~CZ>
+<~DA>Fn</~DA>
+<~DB>Không Tự Động Thêm Khoảng Trống</~DB>
+<~DC>Ngôn Ngữ</~DC>
+<~DD>Chọn Lựa</~DD>
+<~DE>Kiểu Chọn Chữ</~DE>
+<~DF>Kiểu Bước Cursor</~DF>
+<~DG>Xóa Chữ Phía Sau</~DG>
+<~DH>Cắt</~DH>
+<~DI>Sao</~DI>
+<~DJ>Dán</~DJ>
+<~DK>Làm-Ngược</~DK>
+<~DL>Làm-Lại</~DL>
+<~DM>Trợ Giúp</~DM>
+<~DN>Xóa Chữ Bên Phải</~DN>
+<~DO>:-) ...</~DO>
+<~DP>Nhập tiếng nói</~DP>
+<~DQ>Thao tác ứng dụng</~DQ>
+<~DR>Thay đổi ngôn ngữ</~DR>
+<~EA>Xin Chờ</~EA>
+<~EB>Có</~EB>
+<~EC>Không</~EC>
+<~ED>OK</~ED>
+<~EE>Trợ Giúp Thêm</~EE>
+<~EF>Chỉ Dẫn Swype</~EF>
+<~EG>Gõ đây để bắt đầu</~EG>
+<~EH>Lựa chọn ngôn ngữ trong Swype</~EH>
+<~EI>Mẹo Vặt</~EI>
+<~EJ>Mẹo Vặt Swype</~EJ>
+<~EK>Để xem và dùng bản Chỉ Dẫn đúng cách, xin dùng kiểu thẳng đứng.</~EK>
+<~EL>Chọn Phương Thức Cho Vào</~EL>
+<~EM>Chọn một phương thức cho vào khác.</~EM>
+<~EN>Chúng tôi không thể thay đổi phương thức cho vào trong lúc đang ở trong Swype. Để thay đổi phương thức cho vào, gõ-giữ lên khung chữ và chọn Phương Thức Cho Vào từ bảng liệt kê.</~EN>
+<~EO>Rất tiếc, Swype video không tìm ra. Xin ghé thăm <a href="http://www.swype.com">www.swype.com</a> để có thêm thông tin.</~EO>
+<~EP>Exit</~EP>
+<~EQ>Swype Phương Thức Cho Vào</~EQ>
+<~ER>Swype còn đang chạy ở phía sau</~ER>
+<~ES>Để đi ra, xin dùng bảng liệt kê ngữ cảnh của biểu tượng trong khay hệ thống</~ES>
+<~ET>Đang tải...</~ET>
+<~EU>Rung khi nhấn phím</~EU>
+<~EV>Swype bây giờ là bàn phím default của quý vị. Để thay đổi phương thức ghi vào, gõ và giữ trên khung chữ và chọn phương thức ghi vào.</~EV>
+<~EW>Video</~EW>
+<~EX>Nâng Cao</~EX>
+<~EY>Cài Đặt Nâng Cao Của Swype</~EY>
+<~FA>Khởi động lại điện thoại sau khi cài đặt Swype!</~FA>
+<~FB>Khởi động lại điện thoại sau khi gỡ bỏ Swype!</~FB>
+<~FC>Khởi động lại điện thoại để thay đổi này có hiệu lực.</~FC>
+<~FD>Cài đặt Chế độ Nhập Swype về KHÔNG trong Cài đặt Swype trước khi nâng cấp/gỡ bỏ.</~FD>
+<~FE>Lưu</~FE>
+<~FF>Đóng</~FF>
+<~FG>Xong</~FG>
+<~FH>Hãy khởi động lại trước, sau đó nâng cấp hoặc gỡ bỏ Swype</~FH>
+<~FI>Kích thước phím</~FI>
+<~FJ>Nhỏ</~FJ>
+<~FK>Lớn</~FK>
+<~FL>Sắp Xếp</~FL>
+<~FM>Nói bây giờ</~FM>
+<~FN>Đang làm việc</~FN>
+<~FO>Chọn kích thước phím theo chiều ngang</~FO>
+<~FP>Thêm Ngôn Ngữ…</~FP>
+<~FQ>Lỗi. Vui lòng thử lại sau.</~FQ>
+<~FR>Không thể kết nối</~FR>
+<~FS>Lỗi, có quá nhiều lời nói.</~FS>
+<~FT>Sự cố về âm thanh</~FT>
+<~FU>Lỗi máy chủ</~FU>
+<~FV>Không nghe thấy lời nói nào</~FV>
+<~FW>Không tìm thấy lời nói nào khớp</~FW>
+<~FX>Chưa cài đặt chức năng tìm kiếm lời nói</~FX>
+<~FY>Cài đặt Swype</~FY>
+<~FZ>Thêm “<^^>” vào từ điển</~FZ>
+<~GA>Hiện đã có Swype phiên bản mới. Bạn phải cập nhật để tiếp tục sử dụng Swype. Xin ghé thăm beta.swype.com để có thêm thông tin.</~GA>
+<~GB></~GB>
+<~GC>Bạn phải chọn ít nhất một ngôn ngữ để nút quốc tế hoạt động đúng</~GC>
+<~GD>Đoán từ</~GD>
+<~GE>Đoán từ khi gõ</~GE>
+<~GF>Tự động sửa</~GF>
+<~GG>Tự động dùng các từ gợi ý khi bấm thanh Space</~GG>
+<~GH>Hiển thị từ gợi ý</~GH>
+<~GI>Hiển thị từ gợi ý trong văn bản khi gõ</~GI>
+<~GJ>Hoàn thành từ</~GJ>
+<~GK>Tự động sử dụng từ gợi ý khi bấm thanh Space</~GK>
+<~GL>Thêm “<^^>” vào từ điển</~GL>
+<~GM>Thêm tất cả vào từ điển</~GM>
+<~GN>Đặt lại từ điển Swype</~GN>
+<~GO>Xóa tất cả các từ mà bạn đã nhập vào từ điển Swype</~GO>
+<~GP>Thao tác này sẽ xóa tất cả các từ mà bạn đã nhập vào Swype. Tiếp tục?</~GP>
+<~GQ>CÓ</~GQ>
+<~GR>KHÔNG</~GR>
+<~GS>Theo dõi kiểu nét vẽ</~GS>
+<~GT>Độ dài</~GT>
+<~GU>Kiểu</~GU>
+<~GV>Không</~GV>
+<~GW>Đường thẳng</~GW>
+<~GX>Đường tự do</~GX>
+<~GY>Đường sao</~GY>
+<~GZ>Đường tròn</~GZ>
+<~HA>Đường vuông</~HA>
+<~HB>Màu sắc</~HB>
+<~HC>Xanh Dương</~HC>
+<~HD>Đỏ</~HD>
+<~HE>Xanh Lá Cây</~HE>
+<~HF>Xanh Lam</~HF>
+<~HG>Cam</~HG>
+<~HH>Đen</~HH>
+<~HI>Xám Tro</~HI>
+<~HJ>Trong Suốt</~HJ>
+<~HK>Độ dày</~HK>
+<~HL>Mờ</~HL>
+<~HM>Mờ dần</~HM>
+<~HN>Cảm ơn bạn đã sử dụng phiên bản đánh giá này của Swype. Để được trợ giúp, vui lòng truy cập -- http://www.swypeinc.com/help.html. Phiên bản Swype này chỉ có một phần các tính năng đầy đủ. Nếu bạn muốn đánh giá và được cung cấp phiên bản thương mại có đầy đủ chức năng của Swype cho sản phẩm của mình, vui lòng liên hệ bizdev@swypeinc.com. Bạn đang dùng phiên bản Swype theo các điều khoản tại http://swypemedia.swype.com/meego/terms_use_meego.html.</~HN>
+<~HP></~HP>
+<~HQ>Thêm “<^^>” vào từ điển</~HQ>
+<~HR>Gõ để bỏ "<^^>" khỏi từ điển</~HR>
+<~HS>Bật Swype làm bàn phím mặc định của bạn?</~HS>
+<~HT>Tắt Swype</~HT>
+<~HU>Cách Swype:</~HU>
+<~HV>Swype cho phép bạn gõ một từ bằng cách vẽ qua các chữ</~HV>
+<~HW>Viết chữ đôi</~HW>
+<~HX>Tạo một đường vòng hoặc vẽ qua các chữ cái mà bạn muốn lặp lại</~HX>
+<~HY>Danh Sách Chọn Từ</~HY>
+<~HZ>Các lựa chọn thay thế được liệt kê cho từ vừa được nhập vào</~HZ>
+<~IA>Viết Hoa Các Chữ Cái</~IA>
+<~IB>Swype từ trên đầu bàn phím và trở lại</~IB>
+<~IC>Nhảy giữa các chữ cái</~IC>
+<~ID>Tránh các chữ cái mà bạn không muốn để tăng độ chính xác</~ID>
+<~IE>Nút Swype</~IE>
+<~IF>Tìm hiểu về nút Swype</~IF>
+<~IK>Chữ sau đây đã được thêm vào tự điển của quý vị: “<^^>”</~IK>
+<~IV>Chào mừng quý vị đến với Swype!</~IV>
+<~JA>'trước'</~JA>
+<~JD>Sắp Xếp</~JD>
+<~JB>Cắt Các Từ</~JB>
+<~JC>Swype các từ ở các phần nhỏ hơn để tăng độ chính xác</~JC>
+<~IG>Bật</~IG>
+<~IH>Hiện tại</~IH>
+<~II>Chọn hiển thị bàn phím</~II>
+<~IJ>Thay đổi hiển thị của bàn phím</~IJ>
+<~IL>Một cách mới để gõ chữ.</~IL>
+<~IM>Swype là phương pháp mới để gõ chữ</~IM>
+<~IN>Swype là phương pháp nhan hơn để gõ chữ.</~IN>
+<~IO>Bật Swype làm bàn phím mặc định của bạn?</~IO>
+<~IP>Bật Swype làm bàn phím mặc định của bạn</~IP>
+<~IQ>Swype được chọn làm bàn phím mặc định của bạn.</~IQ>
+<~IR>KKhông, cảm ơn</~IR>
+<~IS>Gõ để bỏ "<^^>"</~IS>
+<~IT>Bỏ "<^^>" khỏi điện thoại</~IT>
+<~IU>Chỉ cần vẽ một đường qua các chữ cái của một chữ.</~IU>
+<~JE>Cá nhân từ điển</~JE>
+<~JF>Quản lý từ điển cá nhân của bạn</~JF>
+<~JG>Từ đó đã có trong Swype</~JG>
+<~JH>Xóa</~JH>
+<~JI>Từ đã chọn sẽ bị xóa</~JI>
+<~JK>\u0025\u0064 từ sẽ bị xóa</~JK>
+<~JL>Hiển thị mẹo</~JL>
+<~JM>Bật lời khuyên hữu ích từ Swype</~JM>
+<~JN>Vui lòng thử lại sau</~JN>
+<~JP>Bấm và giữ %ICON% để mở thiết lập</~JP>
+<~JO>Bổ sung</~JO>
+<~JP~></~JP~>
+<~JQ>Lựa chọn ngôn ngữ thứ hai</~JQ>
+<~JR>Ngôn ngữ thứ hai</~JR>
+<~JS>Ngôn ngữ</~JS>
+<~JT>Thay đổi</~JT>
+<~JU>Chọn</~JU>
+<~JV>Gợi ý từ khi gõ</~JV>
+<~JW>Hiển thị từ gợi ý trong trường văn bản khi gõ</~JW>
+<~JX>Thay đổi ngôn ngữ hiện tại</~JX>
+<~JY>Cử chỉ</~JY>
+<~JZ>Học thêm</~JZ>
+<~KA><^^> đã tồn tại trong từ điển</~KA>
+<~KB>Bấm và giữ một phím để có các ký tự khác</~KB>
+<~KC>Cử chỉ Swype</~KC>
+<~KD>Không tìm thấy từ nào khớp, vui lòng thử lại sau.</~KD>
+<~KE>Vui lòng thử lại sau</~KE>
+<~KF>Bấm và giữ %ICON% để thiết lập</~KF>
+<~KG>Bấm và giữ %ICON% để mở thiết lập</~KG>
+<~KH>Bấm và giữ Phím Swype %ICON% để mở thiết lập</~KH>
+<~KI>Bấm và giữ Phím Swype để mở thiết lập</~KI>
+<~KJ>Trống</~KJ>
+<~KK>Từ điển</~KK>
+<~KL>Phát âm</~KL>
+<~KM>Chuyển đổi</~KM>
+<~KN>Chuyển đổi qua lại giữa các bàn phím</~KN>
+<~KO>Xem và chỉnh sửa các tùy chọn Swype</~KO>
+<~KP>Tùy Chọn Ngôn Ngữ</~KP>
+<~KQ>Kích hoạt và thiết lập ngôn ngữ</~KQ>
+<~KR>Cập nhật</~KR>
+<~KS>Cài đặt cập nhật</~KS>
+<~KT>Giấy phép</~KT>
+<~KU>Điều Khoản Dịch Vụ</~KU>
+<~KV>Ngôn ngữ bổ sung</~KV>
+<~KW>Để được trợ giúp thêm, hãy truy cập <a href="http://www.swype.com">www.swype.com</a> để xem mẹo và video.</~KW>
+<~KX>Swype Gestures là các phím tắt trên bàn phím để nhanh chóng hoàn thành các tác vụ chung.</~KX>
+<~KY>Chặn tự động thêm khoảng trống trước từ tiếp theo bằng cách trượt từ phím Khoảng trống đến phím lùi.</~KY>
+<~KZ>Tới Bàn Phím Chỉnh Sửa</~KZ>
+<~LA>Tới Bàn Phím Số</~LA>
+<~LB>Ẩn Bàn Phím</~LB>
+<~LC>Tắt Tự Động Thêm Khoảng Trống</~LC>
+<~LD>Để chuyển đổi giữa hai ngôn ngữ, chỉ đơn giản Swype từ phím Swype đến phím có chữ cái đầu trên đó.</~LD>
+<~LE>Để chọn tất cả văn bản bạn vừa nhập vào, chỉ cần Swype từ phím Swype %ICON% đến 'a'.</~LE>
+<~LF>Chọn Tất Cả:</~LF>
+<~LG>Đổi Ngôn Ngữ</~LG>
+<~LH>Sao</~LH>
+<~LI>Cắt</~LI>
+<~LJ>Dán</~LJ>
+<~LK>Để chọn tất cả, Swype từ Phím Swype <img src="SwLogo.png" class="logo"> sang "a"</~LK>
+<~LL>Để sao chép, Swype từ Phím Swype <img src="SwLogo.png" class="logo"> sang "c"</~LL>
+<~LM>Để cắt, Swype từ Phím Swype <img src="SwLogo.png" class="logo"> sang "x"</~LM>
+<~LN>Để dán, Swype từ Phím Swype <img src="SwLogo.png" class="logo"> sang "v"</~LN>
+<~LO>Để dễ dàng ẩn bàn phím, chỉ cần Swype từ phím Swype đến phím lùi %BSICON%.</~LO>
+<~LP>Bàn phím chỉnh sửa cho phép người dùng di chuyển con trỏ trong văn bản, cũng như thực hiện các tác vụ chỉnh sửa khác.  Để tới bàn phím Chỉnh sửa, Swype từ phím Swype <img src="SwLogo.png" class="logo"> sang phím Biểu tượng (+!=) trên bàn phím.</~LP>
+<~LQ>Để nhanh chóng tới bàn phím Số, Swype từ phím Swype <img src="SwLogo.png" class="logo"> tới số 5.</~LQ>
+<~LR>Để sao chép một từ hoặc một khối văn bản và lưu để dán ở nơi khác, chỉ cần chọn văn bản bằng cách nhấp đúp vào từ hoặc thực hiện Chọn tất cả, sau đó Swype từ phím Swype <img src="SwLogo.png" class="logo"> đến ‘c’.</~LR>
+<~LS>Để xóa một từ hoặc một khối văn bản và lưu để dán ở nơi khác, chỉ cần chọn văn bản bằng cách nhấp đúp vào từ hoặc thực hiện chọn tất cả, sau đó Swype từ phím Swype <img src="SwLogo.png" class="logo"> đến ‘x’.</~LS>
+<~LT>Sau khi sao chép hoặc cắt văn bản, Swype từ phím Swype <img src="SwLogo.png" class="logo"> đến 'v' để dán ở một nơi khác.</~LT>
+<~LU>ConnectClient</~LU>
+<~LV>Connect Preferences</~LV>
+<~LW>Preferred Connection</~LW>
+<~LX>Select the preferred connection</~LX>
+<~LY>Preferred Connection</~LY>
+<~LZ>Swype</~LZ>
+<~MA>Làm mới</~MA>
+<~MB>Phiên bản</~MB>
+<~MC>Connect Messages</~MC>
+<~MD>Press to Refresh your connection to Connect</~MD>
+<~ME>Display the set of received messages</~ME>
+<~MF>Điều Khoản Dịch Vụ</~MF>
+<~MG>View the Terms of Service agreement for Swype Connect</~MG>
+<~MH>Connect Version</~MH>
+<~MI>Swype Connect Messages</~MI>
+<~MJ>Message</~MJ>
+<~MK>Xóa</~MK>
+<~ML>Làm mới</~ML>
+<~MM>Swype Download</~MM>
+<~MN>Tải Xuống Hoàn Tất…Đang Xác Nhận</~MN>
+<~MO>%s%% complete.</~MO>
+<~MP>Hiển thị các nút mũi tên</~MP>
+<~MQ>Các mũi tên điều hướng sẽ được hiển thị</~MQ>
