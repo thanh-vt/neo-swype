@@ -266,7 +266,7 @@ class SwipeDictionaryEngine {
 
             if (tpl.pathLength > kw * 0.4f) {
                 val ratio = traceLen / tpl.pathLength
-                if (ratio < 0.42f || ratio > 2.35f) continue
+                if (ratio !in 0.42f..2.35f) continue
             }
 
             // 1. Elastic ordered key-hit error (does the trace pass close to every letter in order?)
@@ -393,7 +393,7 @@ class SwipeDictionaryEngine {
             if (!qualifies) continue
 
             // Snap two diacritic keys only if the finger stayed deep inside Row 1 across >= 1 key width
-            val samplePts = if (firstDeepIdx >= 0 && lastDeepIdx > firstDeepIdx &&
+            val samplePts = if (firstDeepIdx in 0..<lastDeepIdx &&
                 deepMaxX - deepMinX >= geometry.keyWidth * 0.95f
             ) {
                 listOf(rawTrace[firstDeepIdx], rawTrace[lastDeepIdx])
