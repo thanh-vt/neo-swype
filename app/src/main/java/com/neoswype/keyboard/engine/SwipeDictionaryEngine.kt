@@ -244,6 +244,27 @@ class SwipeDictionaryEngine {
         }
 
         val cleanedTrace = deduplicateTrace(extracted.letterTrace, minStep = geometry.keyWidth * 0.08f)
+        if (cleanedTrace.isEmpty()) return emptyList()
+
+        val kw = geometry.keyWidth.coerceAtLeast(0.05f)
+
+        // Handle 1-letter Vietnamese words swiped with Row-1 diacritic(s)/tone
+        // (e.g., u -> [horn] -> [grave] => "ừ", o -> [horn] -> [grave] => "ờ", o -> [^] -> [`] => "ồ")
+        val hasSwipedDiacritic = extracted.swipedTone != null || extracted.swipedModifiers.isNotEmpty()
+        if (language == KeyboardLanguage.VIETNAMESE && hasSwipedDiacritic &&
+            (cleanedTrace.size == 1 || polylineLength(cleanedTrace) < kw * 0.75f)
+        ) {
+            return decodeSingleLetterDiacriticSwipe(
+                letterPoints = cleanedTrace,
+                swipedTone = extracted.swipedTone,
+                swipedModifiers = extracted.swipedModifiers,
+                geometry = geometry,
+                capitalizeFirst = capitalizeFirst,
+                allCaps = allCaps,
+                maxCandidates = maxCandidates
+            )
+        }
+
         if (cleanedTrace.size < 2) return emptyList()
 
         val traceLoc = resamplePolyline(cleanedTrace)
@@ -251,7 +272,6 @@ class SwipeDictionaryEngine {
         val traceLen = polylineLength(cleanedTrace)
         val traceCorners = extractCorners(traceLoc)
 
-        val kw = geometry.keyWidth.coerceAtLeast(0.05f)
         val startCandidates = nearestKeysAdaptive(cleanedTrace.first(), geometry.keyCenters, kw)
         val endCandidates = nearestKeysAdaptive(cleanedTrace.last(), geometry.keyCenters, kw)
         if (startCandidates.isEmpty() || endCandidates.isEmpty()) return emptyList()
@@ -338,6 +358,108 @@ class SwipeDictionaryEngine {
     }
 
     /**
+     * Decodes a 1-letter Vietnamese word swiped together with one or more Row-1 diacritic/tone keys
+     * (e.g., "ừ", "ờ", "ồ", "ở", "à", "á", "ô", "ơ", "ư", "đ").
+     */
+    private fun decodeSingleLetterDiacriticSwipe(
+        letterPoints: List<Point2D>,
+        swipedTone: VietnameseDiacritics.Tone?,
+        swipedModifiers: Set<VietnameseDiacritics.VowelModifier>,
+        geometry: SwipeGeometry,
+        capitalizeFirst: Boolean,
+        allCaps: Boolean,
+        maxCandidates: Int
+    ): List<Candidate> {
+        var cx = 0f
+        var cy = 0f
+        for (p in letterPoints) {
+            cx += p.x
+            cy += p.y
+        }
+        val anchor = Point2D(cx / letterPoints.size, cy / letterPoints.size)
+        val kw = geometry.keyWidth.coerceAtLeast(0.05f)
+
+        val nearest = geometry.keyCenters.entries
+            .map { (ch, center) -> ch to hypot(anchor.x - center.x, anchor.y - center.y) }
+            .sortedBy { it.second }
+            .take(3)
+            .filter { it.second <= kw * 1.25f }
+
+        if (nearest.isEmpty()) return emptyList()
+
+        val output = LinkedHashMap<String, Candidate>()
+        val requestedTone = swipedTone ?: VietnameseDiacritics.Tone.NONE
+
+        for ((ch, dist) in nearest) {
+            if (output.size >= maxCandidates) break
+            val baseStr = ch.toString()
+
+            // Direct exact synthesis (handles "ừ", "ờ", "ồ", "đ", "ă", "ơ", "ư", etc.)
+            var synth = baseStr
+            var appliedAll = true
+            for (mod in swipedModifiers) {
+                val next = VietnameseDiacritics.applyModifier(synth, mod)
+                if (next != null) {
+                    synth = next
+                } else {
+                    appliedAll = false
+                }
+            }
+            if (swipedTone != null) {
+                val next = VietnameseDiacritics.applyTone(synth, swipedTone)
+                if (next != null) {
+                    synth = next
+                } else {
+                    appliedAll = false
+                }
+            }
+
+            if (appliedAll && synth != baseStr) {
+                val cased = applyOutputCasing(synth, capitalizeFirst, allCaps)
+                val key = cased.lowercase()
+                if (!output.containsKey(key)) {
+                    output[key] = Candidate(
+                        word = cased,
+                        score = dist,
+                        isDefault = output.isEmpty()
+                    )
+                }
+            }
+
+            // Add ranked dictionary variants for the closest 1-letter base
+            if (ch == nearest.first().first) {
+                val entries = viByAscii[baseStr].orEmpty()
+                val ranked = entries.sortedWith(
+                    compareBy<VietnameseLexicon.WordEntry> { entry ->
+                        val wTone = VietnameseDiacritics.extractTone(entry.word)
+                        val wMods = VietnameseDiacritics.extractModifiers(entry.word)
+                        when {
+                            wTone == requestedTone && wMods == swipedModifiers -> 0
+                            wMods.containsAll(swipedModifiers) && (swipedTone == null || wTone == swipedTone) -> 1
+                            wMods == swipedModifiers || (swipedTone != null && wTone == swipedTone) -> 2
+                            else -> 3
+                        }
+                    }.thenByDescending { it.frequency }
+                )
+                for (entry in ranked) {
+                    if (output.size >= maxCandidates) break
+                    val cased = applyOutputCasing(entry.word, capitalizeFirst, allCaps)
+                    val key = cased.lowercase()
+                    if (!output.containsKey(key)) {
+                        output[key] = Candidate(
+                            word = cased,
+                            score = dist + 0.05f,
+                            isDefault = output.isEmpty()
+                        )
+                    }
+                }
+            }
+        }
+
+        return output.values.toList()
+    }
+
+    /**
      * Detects intentional excursions into Row 1 (Vietnamese tones & modifiers)
      * and strips those excursions (plus the straight upward/downward travel stalk
      * back to the nearest sharp corner) so the remaining trace cleanly matches QWERTY letters.
@@ -348,6 +470,7 @@ class SwipeDictionaryEngine {
     ): ExtractedTrace {
         val row1Y = geometry.row1BottomY
         val deepRow1Y = row1Y - geometry.rowHeight * 0.16f
+        val coreRow1Y = row1Y - geometry.rowHeight * 0.35f
         val endStartRow1Y = row1Y - geometry.rowHeight * 0.08f
         val maxSnapDist = geometry.keyWidth * 0.85f
 
@@ -373,6 +496,8 @@ class SwipeDictionaryEngine {
             var minYIdx = segStart
             var firstDeepIdx = -1
             var lastDeepIdx = -1
+            var firstCoreIdx = -1
+            var lastCoreIdx = -1
             var deepMinX = Float.MAX_VALUE
             var deepMaxX = -Float.MAX_VALUE
             for (k in segStart..segEnd) {
@@ -387,16 +512,41 @@ class SwipeDictionaryEngine {
                     if (p.x < deepMinX) deepMinX = p.x
                     if (p.x > deepMaxX) deepMaxX = p.x
                 }
+                if (p.y <= coreRow1Y) {
+                    if (firstCoreIdx < 0) firstCoreIdx = k
+                    lastCoreIdx = k
+                }
             }
 
             val qualifies = minY <= deepRow1Y || (isBoundary && minY <= endStartRow1Y)
             if (!qualifies) continue
 
-            // Snap two diacritic keys only if the finger stayed deep inside Row 1 across >= 1 key width
+            // Snap multiple diacritic keys when the finger stayed deep inside Row 1 across >= 0.85 key width
             val samplePts = if (firstDeepIdx in 0..<lastDeepIdx &&
-                deepMaxX - deepMinX >= geometry.keyWidth * 0.95f
+                deepMaxX - deepMinX >= geometry.keyWidth * 0.85f
             ) {
-                listOf(rawTrace[firstDeepIdx], rawTrace[lastDeepIdx])
+                val anchors = ArrayList<Point2D>(4)
+                // Detect explicit turning corners inside the Row-1 excursion (e.g., o -> ^ -> `)
+                var k = (segStart + 1).coerceAtLeast(1)
+                while (k <= (segEnd - 1).coerceAtMost(rawTrace.lastIndex - 1)) {
+                    if (rawTrace[k].y <= deepRow1Y &&
+                        isSharpTurn(rawTrace[k - 1], rawTrace[k], rawTrace[k + 1], cosThreshold = 0.82f)
+                    ) {
+                        anchors.add(rawTrace[k])
+                        k += 2
+                    } else {
+                        k++
+                    }
+                }
+                val startAnchor = rawTrace[if (firstCoreIdx >= 0) firstCoreIdx else firstDeepIdx]
+                val endAnchor = rawTrace[if (segEnd == rawTrace.lastIndex) segEnd else if (lastCoreIdx >= 0) lastCoreIdx else lastDeepIdx]
+                if (anchors.none { hypot(it.x - startAnchor.x, it.y - startAnchor.y) < geometry.keyWidth * 0.7f }) {
+                    anchors.add(0, startAnchor)
+                }
+                if (anchors.none { hypot(it.x - endAnchor.x, it.y - endAnchor.y) < geometry.keyWidth * 0.7f }) {
+                    anchors.add(endAnchor)
+                }
+                anchors
             } else {
                 listOf(rawTrace[minYIdx])
             }
