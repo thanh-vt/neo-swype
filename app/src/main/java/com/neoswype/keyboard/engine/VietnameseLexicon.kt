@@ -25,8 +25,8 @@ object VietnameseLexicon {
         "còn", "biết", "đang", "rồi", "chỉ", "quá", "thấy", "mới", "lên", "nhà",
         "năm", "ngày", "việt", "nam", "gì", "sao", "nào", "đây", "ở", "thế",
         "hôm", "nay", "mai", "qua", "chưa", "cần", "muốn", "thích", "yêu", "chào",
-        "cảm", "ơn", "xin", "lỗi", "vâng", "dạ", "ừ", "ok", "ko", "đc",
-        "nha", "nhé", "luôn", "thôi", "nhỉ", "à", "ơi", "vậy", "đấy", "chứ",
+        "cảm", "ơn", "xin", "lỗi", "vâng", "dạ", "ừ", "ờ", "ồ", "ok", "ko", "đc",
+        "nha", "nhé", "luôn", "thôi", "nhỉ", "à", "á", "ạ", "ô", "ơ", "ư", "ý", "ơi", "vậy", "đấy", "chứ",
 
         // Common verbs, adjectives, nouns, pronouns
         "bị", "bằng", "tại", "do", "bởi", "giữa", "cùng", "dưới", "trước", "ngoài",

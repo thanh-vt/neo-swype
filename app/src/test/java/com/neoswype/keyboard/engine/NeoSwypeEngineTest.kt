@@ -103,6 +103,54 @@ class NeoSwypeEngineTest {
     }
 
     @Test
+    fun swipeDecoder_singleLetterVietnameseWordsWithDiacritics() {
+        val engine = SwipeDictionaryEngine()
+        val geom = buildVietnamese5RowGeometry()
+        val c = geom.keyCenters
+
+        fun dPt(tone: Tone? = null, mod: VowelModifier? = null): Point2D =
+            geom.diacriticKeys.first { it.tone == tone && it.modifier == mod }.center
+
+        // u -> [horn] -> [grave] => "ừ"
+        val uHornGrave = interpolate(listOf(c['u']!!, dPt(mod = VowelModifier.HORN), dPt(tone = Tone.GRAVE)))
+        assertEquals("ừ", engine.decodeSwipe(uHornGrave, geom, KeyboardLanguage.VIETNAMESE).firstOrNull()?.word)
+
+        // u -> [grave] -> [horn] => "ừ" (reverse diacritic order)
+        val uGraveHorn = interpolate(listOf(c['u']!!, dPt(tone = Tone.GRAVE), dPt(mod = VowelModifier.HORN)))
+        assertEquals("ừ", engine.decodeSwipe(uGraveHorn, geom, KeyboardLanguage.VIETNAMESE).firstOrNull()?.word)
+
+        // o -> [horn] -> [grave] => "ờ"
+        val oHornGrave = interpolate(listOf(c['o']!!, dPt(mod = VowelModifier.HORN), dPt(tone = Tone.GRAVE)))
+        assertEquals("ờ", engine.decodeSwipe(oHornGrave, geom, KeyboardLanguage.VIETNAMESE).firstOrNull()?.word)
+
+        // o -> [^] -> [grave] => "ồ"
+        val oCircGrave = interpolate(listOf(c['o']!!, dPt(mod = VowelModifier.CIRCUMFLEX), dPt(tone = Tone.GRAVE)))
+        assertEquals("ồ", engine.decodeSwipe(oCircGrave, geom, KeyboardLanguage.VIETNAMESE).firstOrNull()?.word)
+
+        // o -> [horn] -> [hook] => "ở"
+        val oHornHook = interpolate(listOf(c['o']!!, dPt(mod = VowelModifier.HORN), dPt(tone = Tone.HOOK)))
+        assertEquals("ở", engine.decodeSwipe(oHornHook, geom, KeyboardLanguage.VIETNAMESE).firstOrNull()?.word)
+
+        // a -> [grave] => "à"
+        val aGrave = interpolate(listOf(c['a']!!, dPt(tone = Tone.GRAVE)))
+        assertEquals("à", engine.decodeSwipe(aGrave, geom, KeyboardLanguage.VIETNAMESE).firstOrNull()?.word)
+
+        // o -> [^] => "ô"
+        val oCirc = interpolate(listOf(c['o']!!, dPt(mod = VowelModifier.CIRCUMFLEX)))
+        assertEquals("ô", engine.decodeSwipe(oCirc, geom, KeyboardLanguage.VIETNAMESE).firstOrNull()?.word)
+
+        // d -> [stroke] => "đ"
+        val dStroke = interpolate(listOf(c['d']!!, dPt(mod = VowelModifier.STROKE)))
+        assertEquals("đ", engine.decodeSwipe(dStroke, geom, KeyboardLanguage.VIETNAMESE).firstOrNull()?.word)
+
+        // Capitalized: Shift + u -> [horn] -> [grave] => "Ừ"
+        assertEquals(
+            "Ừ",
+            engine.decodeSwipe(uHornGrave, geom, KeyboardLanguage.VIETNAMESE, capitalizeFirst = true).firstOrNull()?.word
+        )
+    }
+
+    @Test
     fun swipeDecoder_highAccuracyAcrossManyVietnameseAndEnglishWords() {
         val engine = SwipeDictionaryEngine()
         val geom = buildVietnamese5RowGeometry()
